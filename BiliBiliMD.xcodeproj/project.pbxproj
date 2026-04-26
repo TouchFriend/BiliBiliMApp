@@ -458,7 +458,7 @@
 		BF9A716E2F9469AB008EB74C /* NJDetailAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDetailAd.mm; sourceTree = "<group>"; };
 		BF9A716F2F9469AB008EB74C /* NJDetailAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDetailAd.xm; sourceTree = "<group>"; };
 		BF9A71702F9469AB008EB74C /* NJDetailPlayerAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDetailPlayerAd.mm; sourceTree = "<group>"; };
-		BF9A71712F9469AB008EB74C /* NJDetailPlayerAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDetailPlayerAd.xm; sourceTree = "<group>"; };
+		BF9A71712F9469AB008EB74C /* NJDetailPlayerAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJDetailPlayerAd.xm; sourceTree = "<group>"; };
 		BF9A71722F9469AB008EB74C /* NJShareChannelsDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJShareChannelsDataItem.h; sourceTree = "<group>"; };
 		BF9A71732F9469AB008EB74C /* NJShareChannelsDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJShareChannelsDataItem.m; sourceTree = "<group>"; };
 		BF9A71742F9469AB008EB74C /* NJUpperRcmdDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJUpperRcmdDataItem.h; sourceTree = "<group>"; };

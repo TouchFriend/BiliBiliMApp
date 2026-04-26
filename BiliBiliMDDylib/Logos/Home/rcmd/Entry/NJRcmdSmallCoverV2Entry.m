@@ -6,6 +6,7 @@
 //
 
 #import "NJRcmdSmallCoverV2Entry.h"
+#import "NJCommonDefine.h"
 
 @implementation NJRcmdSmallCoverV2Entry
 
@@ -17,6 +18,35 @@
     // 特殊活动
     if ([data[@"card_goto"] isEqualToString:@"special_s"]) {
         return nil;
+    }
+    
+    // 竖屏模式
+    if (!NJ_VERTICAL_SCREEN_MODE_VALUE) {
+        if ([data[@"uri"] hasPrefix:@"bilibili://story/"]) {
+            data[@"uri"] = [data[@"uri"] stringByReplacingOccurrencesOfString:@"bilibili://story/"
+                                                                                
+                                                                   withString:@"bilibili://video/"];
+        }
+        // 去掉「竖屏」
+        if ([data[@"rcmd_reason_style"][@"text"] containsString:@"竖屏"]) {
+            NSString *text = data[@"rcmd_reason_style"][@"text"];
+
+            // 1. 按 | 分割
+            NSArray *parts = [text componentsSeparatedByString:@"|"];
+
+            // 2. 过滤掉“竖屏”，顺便去掉首尾空格
+            NSMutableArray *filtered = [NSMutableArray array];
+            for (NSString *part in parts) {
+                NSString *trim = [part stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceCharacterSet]];
+                if (![trim isEqualToString:@"竖屏"] && trim.length > 0) {
+                    [filtered addObject:trim];
+                }
+            }
+
+            // 3. 重新拼接
+            NSString *result = [filtered componentsJoinedByString:@" | "];
+            data[@"rcmd_reason_style"][@"text"] = result;
+        }
     }
     return data;
 }
