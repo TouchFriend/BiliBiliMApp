@@ -33,6 +33,8 @@
 #define NJ_FOLLOW_DEFAULT_TAB @"followDefaultTab"
 // 自动领取大会员福利
 #define NJ_AUTO_RECEIVE_COUPON_BIZ_ID @"autoReceiveCoupon"
+// 分享视频
+#define NJ_SHARE_VIDEO_BIZ_ID @"shareVideo"
 // 竖屏模式
 #define NJ_VERTICAL_SCREEN_MODE_BIZ_ID @"verticalScreenMode"
 // 分享数据

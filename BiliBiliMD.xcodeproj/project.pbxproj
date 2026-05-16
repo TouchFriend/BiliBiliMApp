@@ -527,7 +527,7 @@
 		BF9A71BE2F9469AB008EB74C /* NJRcmdSmallCoverV9Entry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdSmallCoverV9Entry.h; sourceTree = "<group>"; };
 		BF9A71BF2F9469AB008EB74C /* NJRcmdSmallCoverV9Entry.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJRcmdSmallCoverV9Entry.m; sourceTree = "<group>"; };
 		BF9A71C12F9469AB008EB74C /* NJRcmdAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJRcmdAd.mm; sourceTree = "<group>"; };
-		BF9A71C22F9469AB008EB74C /* NJRcmdAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJRcmdAd.xm; sourceTree = "<group>"; };
+		BF9A71C22F9469AB008EB74C /* NJRcmdAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJRcmdAd.xm; sourceTree = "<group>"; };
 		BF9A71C32F9469AB008EB74C /* NJRcmdCardDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdCardDataItem.h; sourceTree = "<group>"; };
 		BF9A71C42F9469AB008EB74C /* NJRcmdCardDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJRcmdCardDataItem.m; sourceTree = "<group>"; };
 		BF9A71C62F9469AB008EB74C /* NJSkinDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSkinDataItem.h; sourceTree = "<group>"; };

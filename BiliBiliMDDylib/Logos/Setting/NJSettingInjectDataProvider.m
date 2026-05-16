@@ -43,6 +43,11 @@
                                                            cellId:NJ_SWITCH_CELL_ID
                                                             title:@"自动领取大会员福利"
                                                                   on:NJ_AUTO_RECEIVE_COUPON_VALUE saveKey:NJ_AUTO_RECEIVE_COUPON_KEY]];
+    if (NSClassFromString(@"BBPhoneDownloadVC")) {
+        [datas addObject:[[NJSettingSkullViewModel alloc] initWithBizId:NJ_SHARE_VIDEO_BIZ_ID
+                                                                 cellId:NJ_COMMON_CELL_ID
+                                                                  title:@"分享视频"]];
+    }
     [datas addObject:[[NJSettingSwitchViewModel alloc] initWithBizId:NJ_VERTICAL_SCREEN_MODE_BIZ_ID
                                                            cellId:NJ_SWITCH_CELL_ID
                                                             title:@"竖屏模式"

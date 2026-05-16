@@ -17,6 +17,14 @@
 // 官网地址
 #define NJ_OFFICIAL_WEBSITE_URL_STR @"https://github.com/TouchFriend/BiliBiliMApp"
 
+@interface BBPhoneNavigator : NSObject
+
++ (id)sharedNavigator;
+
+- (void)showDownloadView;
+
+@end
+
 @interface NJSettingBizHandler ()
 
 /// 数据提供者
@@ -90,6 +98,11 @@
         [self handleFollowDefaultTabWithViewModel:viewModel];
         return;
     }
+    // 分享视频
+    if ([bizId isEqualToString:NJ_SHARE_VIDEO_BIZ_ID]) {
+        [self handleShareVideoWithViewModel:viewModel];
+        return;
+    }
 }
 
 #pragma mark - Private Methods
@@ -147,6 +160,14 @@
     // 保存
     [[NJSettingCache sharedInstance] saveFollowDefaultTab:model.bizId];
     [self.tableView reloadData];
+}
+
+/// 点击分享视频
+/// - Parameter viewModel: 数据
+- (void)handleShareVideoWithViewModel:(NJSettingSkullViewModel *)viewModel {
+    if (NSClassFromString(@"BBPhoneDownloadVC")) {
+        [[NSClassFromString(@"BBPhoneNavigator") sharedNavigator] showDownloadView];
+    }
 }
 
 - (void)aSwitchChange:(UISwitch *)aSwitch
