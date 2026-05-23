@@ -8,6 +8,8 @@
 #import "BFCApiOptions.h"
 #import "BFCApiModelDescription.h"
 
+typedef void (^NJRequestCompletionHandler)(NSData *, NSURLResponse *, NSError *);
+
 @protocol BFCApiMetrics <NSObject>
 
 @end
@@ -43,41 +45,21 @@
 
 @interface BFCRequest : NSObject
 
+// 创建hook完成闭包
+- (NJRequestCompletionHandler )nj_createHookCompletionHandler:(NJRequestCompletionHandler)completionHandler;
+
 @end
 
 %hook BFCRequest
 
+// 8.76.0及以下版本，拥有此方法
 - (id)initWithRequest:(NSURLRequest *)request
              taskType:(unsigned long long)type
              priority:(long long)priority
       progressHandler:(void (^)(long long param1, long long param2, long long param3))progressHandler
        metricsHandler:(void (^)(id<BFCApiMetrics> metrics))metricsHandler
     completionHandler:(void (^)(NSData *data, NSURLResponse *response, NSError *error))completionHandler {
-        void (^hookCompletionHandler)(NSData *, NSURLResponse *, NSError *) = ^(NSData *data, NSURLResponse *response, NSError *error) {
-            /*
-            if (data) {
-                NSString *urlStr = response.URL.nj_fullPath;
-                id jsonObject = [NSJSONSerialization JSONObjectWithData:data
-                                                               options:NSJSONReadingMutableContainers
-                                                                 error:nil];
-                NSData *jsonData = [NSJSONSerialization dataWithJSONObject:jsonObject
-                                                                 options:NSJSONWritingPrettyPrinted
-                                                                   error:nil];
-
-                NSString *jsonString = [[NSString alloc] initWithData:jsonData
-                                                              encoding:NSUTF8StringEncoding];
-                NSLog(@"%@:url:%@ \n%@", nj_logPrefix, urlStr, jsonString);
-            }
-             */
-            if (completionHandler) {
-                data = [[NJApiDataManger sharedInstance] handleWithData:data
-                                                               response:response
-                                                                  error:error];
-                completionHandler(data,
-                                  response,
-                                  error);
-            }
-        };
+        NJRequestCompletionHandler hookCompletionHandler = [self nj_createHookCompletionHandler:completionHandler];
         return %orig(request,
                      type,
                      priority,
@@ -86,6 +68,54 @@
                      hookCompletionHandler);
         
 }
+
+// 8.76.0以上版本，拥有此方法
+- (id)initWithRequest:(NSURLRequest *)request
+             taskType:(unsigned long long)type
+      progressHandler:(void (^)(long long param1, long long param2, long long param3))progressHandler
+       metricsHandler:(void (^)(id<BFCApiMetrics> metrics))metricsHandler
+    completionHandler:(void (^)(NSData *data, NSURLResponse *response, NSError *error))completionHandler {
+        NJRequestCompletionHandler hookCompletionHandler = [self nj_createHookCompletionHandler:completionHandler];
+        return %orig(request,
+                     type,
+                     progressHandler,
+                     metricsHandler,
+                     hookCompletionHandler);
+        
+}
+
+// 创建hook完成闭包
+%new
+- (NJRequestCompletionHandler )nj_createHookCompletionHandler:(NJRequestCompletionHandler)completionHandler {
+    void (^hookCompletionHandler)(NSData *, NSURLResponse *, NSError *) = ^(NSData *data, NSURLResponse *response, NSError *error) {
+        /*
+        if (data) {
+            NSString *urlStr = response.URL.nj_fullPath;
+            id jsonObject = [NSJSONSerialization JSONObjectWithData:data
+                                                           options:NSJSONReadingMutableContainers
+                                                             error:nil];
+            NSData *jsonData = [NSJSONSerialization dataWithJSONObject:jsonObject
+                                                             options:NSJSONWritingPrettyPrinted
+                                                               error:nil];
+
+            NSString *jsonString = [[NSString alloc] initWithData:jsonData
+                                                          encoding:NSUTF8StringEncoding];
+            NSLog(@"%@:url:%@ \n%@", nj_logPrefix, urlStr, jsonString);
+        }
+         */
+        if (completionHandler) {
+            data = [[NJApiDataManger sharedInstance] handleWithData:data
+                                                           response:response
+                                                              error:error];
+            completionHandler(data,
+                              response,
+                              error);
+        }
+    };
+    return hookCompletionHandler;
+}
+
+
 
 %end
 

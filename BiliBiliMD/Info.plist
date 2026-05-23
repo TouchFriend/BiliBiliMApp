@@ -62,7 +62,7 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>8.76.0</string>
+	<string>8.89.0</string>
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -223,9 +223,9 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>87600100</string>
+	<string>88900100</string>
 	<key>DTAppStoreToolsBuild</key>
-	<string>17C53</string>
+	<string>17E187</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
@@ -307,7 +307,7 @@
 		<string>openapp.jdmobile</string>
 		<string>vipshop</string>
 		<string>imeituan</string>
-		<string>dewuapp</string>
+		<string>fleamarket</string>
 		<string>taobao</string>
 		<string>tbopen</string>
 		<string>wireless1688</string>
