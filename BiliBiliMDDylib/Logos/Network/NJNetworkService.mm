@@ -39,7 +39,7 @@ typedef void (^NJRequestCompletionHandler)(NSData *, NSURLResponse *, NSError *)
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BFCApiModelDescription; @class BFCApiRequest; @class BFCRequest; @class BFCApiRequestOperation; @class BFCApiOptions; @class BFCAccountHTTPCookie; 
+@class BFCApiOptions; @class BFCRequest; @class BFCApiRequestOperation; @class BFCApiModelDescription; @class BFCAccountHTTPCookie; @class BFCApiRequest; 
 
 
 #line 18 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Network/NJNetworkService.xm"

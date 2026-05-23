@@ -40,7 +40,7 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BAPIAppCardV1Card; @class BAPIAppCardV1PopularTopEntrance; @class BAPIAppShowPopularV1PopularReply; 
+@class BAPIAppCardV1Card; @class BAPIAppShowPopularV1PopularReply; @class BAPIAppCardV1PopularTopEntrance; 
 
 
 #line 19 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Home/HotTopic/NJHotTopicAd.xm"
