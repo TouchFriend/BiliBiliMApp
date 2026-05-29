@@ -76,20 +76,6 @@
 
 #pragma mark - Private Methods
 
-/// 处理版块数据
-/// - Parameter tabData: 版块数据
-- (NSDictionary *)handleTabData:(NSMutableDictionary *)tabData {
-    NSString *uri = tabData[@"uri"];
-    if (!uri || ![uri isKindOfClass:[NSString class]]) {
-        return tabData;
-    }
-    // 活动版块，比如新征程
-    if ([uri containsString:@"home_activity_tab"]) {
-        return nil;
-    }
-    return tabData;
-}
-
 #pragma mark - Property Methods
 
 
