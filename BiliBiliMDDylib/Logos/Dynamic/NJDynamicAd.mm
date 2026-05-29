@@ -1,4 +1,4 @@
-#line 1 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliTweak/BiliBiliTweak/src/Dynamic/NJDynamicAd.xm"
+#line 1 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Dynamic/NJDynamicAd.xm"
 
 
 
@@ -56,10 +56,10 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BAPIAppDynamicV2Module; @class BAPIAppDynamicV2ModuleAdditional; @class BAPIAppDynamicV2DynamicList; @class BAPIAppDynamicV2ModuleDynamic; @class BAPIAppDynamicV2DynamicItem; @class BAPIAppDynamicV2AdditionCommon; @class BAPIAppDynamicV2DynTabReply; 
+@class BAPIAppDynamicV2DynamicList; @class BAPIAppDynamicV2DynamicItem; @class BAPIAppDynamicV2DynTabReply; @class BAPIAppDynamicV2ModuleDynamic; @class BAPIAppDynamicV2Module; @class BAPIAppDynamicV2AdditionCommon; @class BAPIAppDynamicV2ModuleAdditional; 
 
 
-#line 35 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliTweak/BiliBiliTweak/src/Dynamic/NJDynamicAd.xm"
+#line 35 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Dynamic/NJDynamicAd.xm"
 static BOOL _logos_method$App$BAPIAppDynamicV2AdditionCommon$nj_isFilter(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2AdditionCommon* _LOGOS_SELF_CONST, SEL); static NSSet<NSNumber *> * _logos_method$App$BAPIAppDynamicV2AdditionCommon$nj_filterTypes(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2AdditionCommon* _LOGOS_SELF_CONST, SEL); static BOOL _logos_method$App$BAPIAppDynamicV2ModuleAdditional$nj_isFilter(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2ModuleAdditional* _LOGOS_SELF_CONST, SEL); static NSSet<NSNumber *> * _logos_method$App$BAPIAppDynamicV2ModuleAdditional$nj_filterTypes(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2ModuleAdditional* _LOGOS_SELF_CONST, SEL); static BOOL _logos_method$App$BAPIAppDynamicV2ModuleDynamic$nj_isFilter(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2ModuleDynamic* _LOGOS_SELF_CONST, SEL); static BOOL _logos_method$App$BAPIAppDynamicV2Module$nj_isFilter(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2Module* _LOGOS_SELF_CONST, SEL); static BOOL _logos_method$App$BAPIAppDynamicV2DynamicItem$nj_isFilter(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2DynamicItem* _LOGOS_SELF_CONST, SEL); static NSMutableArray * (*_logos_orig$App$BAPIAppDynamicV2DynamicList$listArray)(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2DynamicList* _LOGOS_SELF_CONST, SEL); static NSMutableArray * _logos_method$App$BAPIAppDynamicV2DynamicList$listArray(_LOGOS_SELF_TYPE_NORMAL BAPIAppDynamicV2DynamicList* _LOGOS_SELF_CONST, SEL); static BAPIAppDynamicV2DynTabReply* (*_logos_orig$App$BAPIAppDynamicV2DynTabReply$initWithData$extensionRegistry$error$)(_LOGOS_SELF_TYPE_INIT BAPIAppDynamicV2DynTabReply*, SEL, id, id, id *) _LOGOS_RETURN_RETAINED; static BAPIAppDynamicV2DynTabReply* _logos_method$App$BAPIAppDynamicV2DynTabReply$initWithData$extensionRegistry$error$(_LOGOS_SELF_TYPE_INIT BAPIAppDynamicV2DynTabReply*, SEL, id, id, id *) _LOGOS_RETURN_RETAINED; 
 
 
@@ -286,7 +286,7 @@ static NSMutableArray * _logos_method$App$BAPIAppDynamicV2DynamicList$listArray(
     }
     
     [self setListArray:items];
-    return origListArray;
+    return items;
 }
 
 

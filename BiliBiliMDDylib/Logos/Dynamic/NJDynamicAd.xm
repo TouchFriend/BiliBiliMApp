@@ -258,7 +258,7 @@
     }
     // 保存过滤后的数据
     [self setListArray:items];
-    return origListArray;
+    return items;
 }
 
 %end
