@@ -17,6 +17,8 @@ typedef void (^NJRequestCompletionHandler)(NSData *, NSURLResponse *, NSError *)
 
 %group App
 
+/****************** URLSession ******************/
+
 // 发送请求的最上层的类
 %hook BFCApiRequest
 
@@ -172,6 +174,27 @@ typedef void (^NJRequestCompletionHandler)(NSData *, NSURLResponse *, NSError *)
 }
 
 %end
+
+/****************** URLSession ******************/
+
+/****************** grpc ******************/
+/*
+%hook BFCMossServiceWrapper
+
++ (void)handleRpcRequestWithRequest:(id)request responseClass:(Class)_class service:(id)service serviceName:(id)name handler:(void (^)(id reply, NSError *error))handler {
+    void (^hookCompletionHandler)(id, NSError *) = ^(id reply, NSError *error) {
+//        NSLog(@"%@:%@-%p-%s-reply:%@", nj_logPrefix, NSStringFromClass([(id)self class]), self, __FUNCTION__, reply);
+        if (handler) {
+            handler(reply, error);
+        }
+    };
+    %orig(request, _class, service, name, hookCompletionHandler);
+}
+
+%end
+ */
+
+/****************** grpc ******************/
 
 %end
 

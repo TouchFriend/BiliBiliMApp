@@ -277,6 +277,24 @@
 
 /****************************** 提示 ************************************/
 
+
+// 视频全屏播放完毕-推荐列表的广告
+@interface BAPIAppViewuniteV1ViewEndPageReply : NSObject
+
+@property (retain, nonatomic) NSMutableArray *relatesArray;
+
+@end
+
+%hook BAPIAppViewuniteV1ViewEndPageReply
+
+- (id)initWithData:(id)data extensionRegistry:(id)registry error:(id *)error {
+    BAPIAppViewuniteV1ViewEndPageReply *reply = %orig;
+    reply.relatesArray = nil;
+    return reply;
+}
+
+%end
+
 %end
 
 %ctor {
