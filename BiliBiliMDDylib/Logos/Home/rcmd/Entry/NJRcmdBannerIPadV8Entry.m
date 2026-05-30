@@ -34,10 +34,7 @@
 }
 
 - (NSDictionary *_Nullable)handleBannerData:(NSMutableDictionary *)bannerDic {
-    if (bannerDic[@"is_ad"]) {
-        return nil;
-    }
-    return bannerDic;
+    return nil;
 }
 
 
