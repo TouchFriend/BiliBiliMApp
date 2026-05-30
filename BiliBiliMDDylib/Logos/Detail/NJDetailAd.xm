@@ -240,6 +240,16 @@
 
 %end
 
+// iPad的推荐列表广告
+%hook BAPIAdV1SourceContentDto
+
+- (id)initWithData:(id)data extensionRegistry:(id)registry error:(id *)error {
+    BAPIAdV1SourceContentDto *dto = %orig(nil, registry, error);
+    return dto;
+}
+
+%end
+
 /****************************** 简介标签 ************************************/
 
 /****************************** 评论标签 ************************************/

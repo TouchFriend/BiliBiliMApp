@@ -185,6 +185,21 @@
 
 %end
 
+@interface BBLiveTopPendantContainerView : UIView
+
+@end
+
+// 顶部吊坠
+%hook BBLiveTopPendantContainerView
+
+- (void)didMoveToSuperview {
+    if (self.superview) {
+        [self removeFromSuperview];
+    }
+}
+
+%end
+
 
 // 礼物动画
 // BBLiveBaseMP4AnimationView
