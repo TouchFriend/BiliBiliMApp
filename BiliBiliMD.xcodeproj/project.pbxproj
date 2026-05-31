@@ -331,7 +331,7 @@
 		BF52EE852FC15386001066D9 /* NJSettingSwitchTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = BF52ECD32FC15385001066D9 /* NJSettingSwitchTableViewCell.m */; };
 		BF52EE862FC15386001066D9 /* NJHD2Setting.mm in Sources */ = {isa = PBXBuildFile; fileRef = BF52ECDA2FC15385001066D9 /* NJHD2Setting.mm */; };
 		BF52EE872FC15386001066D9 /* NJChangePlaybackRate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF52EC092FC15385001066D9 /* NJChangePlaybackRate.swift */; };
-		BF52EE882FC15386001066D9 /* NJLaunchAd.m in Sources */ = {isa = PBXBuildFile; fileRef = BF52EC9A2FC15385001066D9 /* NJLaunchAd.m */; };
+		BF52EE882FC15386001066D9 /* NJLaunchAd.mm in Sources */ = {isa = PBXBuildFile; fileRef = BF52EC9A2FC15385001066D9 /* NJLaunchAd.mm */; };
 		BF52EE892FC15386001066D9 /* NJApiDataItem.m in Sources */ = {isa = PBXBuildFile; fileRef = BF52ECB22FC15385001066D9 /* NJApiDataItem.m */; };
 		BF52EE8A2FC15386001066D9 /* NJRcmdSmallCoverV9Entry.m in Sources */ = {isa = PBXBuildFile; fileRef = BF52EC7F2FC15385001066D9 /* NJRcmdSmallCoverV9Entry.m */; };
 		BF52EE8B2FC15386001066D9 /* NJRcmdCmDoubleV7Entry.m in Sources */ = {isa = PBXBuildFile; fileRef = BF52EC752FC15385001066D9 /* NJRcmdCmDoubleV7Entry.m */; };
@@ -546,8 +546,8 @@
 		BF52EC952FC15385001066D9 /* NJTabAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJTabAd.xm; sourceTree = "<group>"; };
 		BF52EC962FC15385001066D9 /* NJTabDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJTabDataItem.h; sourceTree = "<group>"; };
 		BF52EC972FC15385001066D9 /* NJTabDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJTabDataItem.m; sourceTree = "<group>"; };
-		BF52EC9A2FC15385001066D9 /* NJLaunchAd.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJLaunchAd.m; sourceTree = "<group>"; };
-		BF52EC9B2FC15385001066D9 /* NJLaunchAd.x */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJLaunchAd.x; sourceTree = "<group>"; };
+		BF52EC9A2FC15385001066D9 /* NJLaunchAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJLaunchAd.mm; sourceTree = "<group>"; };
+		BF52EC9B2FC15385001066D9 /* NJLaunchAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJLaunchAd.xm; sourceTree = "<group>"; };
 		BF52EC9D2FC15385001066D9 /* NJLogger.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJLogger.mm; sourceTree = "<group>"; };
 		BF52EC9E2FC15385001066D9 /* NJLogger.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJLogger.xm; sourceTree = "<group>"; };
 		BF52ECA02FC15385001066D9 /* NJMineDataHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJMineDataHandler.h; sourceTree = "<group>"; };
@@ -1211,8 +1211,8 @@
 		BF52EC9C2FC15385001066D9 /* Launch */ = {
 			isa = PBXGroup;
 			children = (
-				BF52EC9A2FC15385001066D9 /* NJLaunchAd.m */,
-				BF52EC9B2FC15385001066D9 /* NJLaunchAd.x */,
+				BF52EC9A2FC15385001066D9 /* NJLaunchAd.mm */,
+				BF52EC9B2FC15385001066D9 /* NJLaunchAd.xm */,
 			);
 			path = Launch;
 			sourceTree = "<group>";
@@ -2084,7 +2084,7 @@
 				BF52EE852FC15386001066D9 /* NJSettingSwitchTableViewCell.m in Sources */,
 				BF52EE862FC15386001066D9 /* NJHD2Setting.mm in Sources */,
 				BF52EE872FC15386001066D9 /* NJChangePlaybackRate.swift in Sources */,
-				BF52EE882FC15386001066D9 /* NJLaunchAd.m in Sources */,
+				BF52EE882FC15386001066D9 /* NJLaunchAd.mm in Sources */,
 				BF52EE892FC15386001066D9 /* NJApiDataItem.m in Sources */,
 				BF52EE8A2FC15386001066D9 /* NJRcmdSmallCoverV9Entry.m in Sources */,
 				BF52EE8B2FC15386001066D9 /* NJRcmdCmDoubleV7Entry.m in Sources */,

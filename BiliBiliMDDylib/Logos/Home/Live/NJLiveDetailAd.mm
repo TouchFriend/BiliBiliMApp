@@ -27,7 +27,7 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BBLiveVerticalPanelViewController; @class BBLiveFollowCardAlertComponent; @class BBLiveTopRightEntranceManager; @class BBLiveTopPendantContainerView; @class BBLiveChainView; @class BBLiveFullScreenFloatPanelView; @class BBLiveVerticalCenterBar; @class BBLiveShoppingExplainCardViewModel; @class BBLiveBaseMixedRankEntryView; @class BBLiveRevenueCardsContentView; @class BBLiveFunctionCardTaskManager; @class BBLiveBasePopularRankEntryView; @class BBLiveBaseAppointmentCardView; @class BBLiveBasePopularHotRankEntryView; @class BBLiveBaseAnimationView; @class BBLiveBaseAreaRankEntryView; @class BBLiveBaseAppointmentEntryView; @class BBLivePoliticalFullScreenTopBar; @class BBLiveVerticalTopBar; @class BBLChronFunctionCard; @class LynxView; 
+@class BBLChronFunctionCard; @class BBLiveBaseAnimationView; @class LynxView; @class BBLiveShoppingExplainCardViewModel; @class BBLiveVerticalTopBar; @class BBLiveBaseMixedRankEntryView; @class BBLiveBaseAreaRankEntryView; @class BBLiveVerticalCenterBar; @class BBLiveTopPendantContainerView; @class BBLiveFollowCardAlertComponent; @class BBLiveBasePopularRankEntryView; @class BBLiveTopRightEntranceManager; @class BBLiveFullScreenFloatPanelView; @class BBLivePoliticalFullScreenTopBar; @class BBLiveRevenueCardsContentView; @class BBLiveChainView; @class BBLiveVerticalPanelViewController; @class BBLiveFunctionCardTaskManager; @class BBLiveBasePopularHotRankEntryView; @class BBLiveBaseAppointmentCardView; @class BBLiveBaseAppointmentEntryView; 
 
 
 #line 6 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Home/Live/NJLiveDetailAd.xm"
