@@ -268,8 +268,12 @@
 
 - (void)setObjects:(NSArray *)objects {
     // 黑名单类型
-    NSArray<Class> *blacklistClasses = @[NSClassFromString(@"BFCCommentSubjectTopCardModel")
-    ];
+    NSMutableArray<Class> *blacklistClasses = [NSMutableArray array];
+
+    Class BFCCommentSubjectTopCardModelClass = NSClassFromString(@"BFCCommentSubjectTopCardModel");
+    if (BFCCommentSubjectTopCardModelClass) {
+        [blacklistClasses addObject:BFCCommentSubjectTopCardModelClass];
+    }
 
     // 过滤
     NSArray *filteredObjects = [objects filteredArrayUsingPredicate:[NSPredicate predicateWithBlock:^BOOL(id obj, NSDictionary *bindings) {
