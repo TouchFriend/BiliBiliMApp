@@ -423,7 +423,7 @@
 		BF081A9B2FCBF477002E4039 /* NJStoryPipeline.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryPipeline.h; sourceTree = "<group>"; };
 		BF081A9C2FCBF477002E4039 /* NJStoryPipeline.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJStoryPipeline.m; sourceTree = "<group>"; };
 		BF081A9E2FCBF477002E4039 /* NJDetailAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDetailAd.mm; sourceTree = "<group>"; };
-		BF081A9F2FCBF477002E4039 /* NJDetailAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDetailAd.xm; sourceTree = "<group>"; };
+		BF081A9F2FCBF477002E4039 /* NJDetailAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJDetailAd.xm; sourceTree = "<group>"; };
 		BF081AA02FCBF477002E4039 /* NJDetailPlayerAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDetailPlayerAd.mm; sourceTree = "<group>"; };
 		BF081AA12FCBF477002E4039 /* NJDetailPlayerAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDetailPlayerAd.xm; sourceTree = "<group>"; };
 		BF081AA22FCBF477002E4039 /* NJShareChannelsDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJShareChannelsDataItem.h; sourceTree = "<group>"; };
@@ -456,7 +456,7 @@
 		BF081AC22FCBF477002E4039 /* BAPIAppCardV1Card.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BAPIAppCardV1Card.h; sourceTree = "<group>"; };
 		BF081AC32FCBF477002E4039 /* BAPIAppCardV1SmallCoverV5.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BAPIAppCardV1SmallCoverV5.h; sourceTree = "<group>"; };
 		BF081AC52FCBF477002E4039 /* NJHotTopicAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJHotTopicAd.mm; sourceTree = "<group>"; };
-		BF081AC62FCBF477002E4039 /* NJHotTopicAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJHotTopicAd.xm; sourceTree = "<group>"; };
+		BF081AC62FCBF477002E4039 /* NJHotTopicAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJHotTopicAd.xm; sourceTree = "<group>"; };
 		BF081AC82FCBF477002E4039 /* NJLiveIndexFeedActivityCardV1Entity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJLiveIndexFeedActivityCardV1Entity.h; sourceTree = "<group>"; };
 		BF081AC92FCBF477002E4039 /* NJLiveIndexFeedActivityCardV1Entity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJLiveIndexFeedActivityCardV1Entity.m; sourceTree = "<group>"; };
 		BF081ACA2FCBF477002E4039 /* NJLiveIndexFeedBannerV1Entity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJLiveIndexFeedBannerV1Entity.h; sourceTree = "<group>"; };
@@ -537,7 +537,7 @@
 		BF081B232FCBF477002E4039 /* NJApiDataManger.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJApiDataManger.h; sourceTree = "<group>"; };
 		BF081B242FCBF477002E4039 /* NJApiDataManger.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJApiDataManger.m; sourceTree = "<group>"; };
 		BF081B252FCBF477002E4039 /* NJNetworkService.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJNetworkService.mm; sourceTree = "<group>"; };
-		BF081B262FCBF477002E4039 /* NJNetworkService.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJNetworkService.xm; sourceTree = "<group>"; };
+		BF081B262FCBF477002E4039 /* NJNetworkService.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJNetworkService.xm; sourceTree = "<group>"; };
 		BF081B282FCBF477002E4039 /* NJSearchSquareCardEntity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSearchSquareCardEntity.h; sourceTree = "<group>"; };
 		BF081B292FCBF477002E4039 /* NJSearchSquareCardEntity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJSearchSquareCardEntity.m; sourceTree = "<group>"; };
 		BF081B2A2FCBF477002E4039 /* NJSearchSquareCardHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSearchSquareCardHandler.h; sourceTree = "<group>"; };
@@ -681,7 +681,7 @@
 		BF081BC82FCBF477002E4039 /* NJCommonDefineForSwift.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJCommonDefineForSwift.h; sourceTree = "<group>"; };
 		BF081BC92FCBF477002E4039 /* NJCommonDefineForSwift.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJCommonDefineForSwift.m; sourceTree = "<group>"; };
 		BF081BCA2FCBF477002E4039 /* NJDebug.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDebug.mm; sourceTree = "<group>"; };
-		BF081BCB2FCBF477002E4039 /* NJDebug.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDebug.xm; sourceTree = "<group>"; };
+		BF081BCB2FCBF477002E4039 /* NJDebug.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJDebug.xm; sourceTree = "<group>"; };
 		BF081BCC2FCBF477002E4039 /* NJPluginInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJPluginInfo.h; sourceTree = "<group>"; };
 		BF081BCD2FCBF477002E4039 /* NJPluginInfo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJPluginInfo.m; sourceTree = "<group>"; };
 		BF081BCE2FCBF477002E4039 /* NJSettingCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSettingCache.h; sourceTree = "<group>"; };

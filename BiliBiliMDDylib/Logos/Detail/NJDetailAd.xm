@@ -263,6 +263,29 @@
 //
 //%end
 
+// 大家都在搜
+%hook BFCCommentListVM
+
+- (void)setObjects:(NSArray *)objects {
+    // 黑名单类型
+    NSArray<Class> *blacklistClasses = @[NSClassFromString(@"BFCCommentSubjectTopCardModel")
+    ];
+
+    // 过滤
+    NSArray *filteredObjects = [objects filteredArrayUsingPredicate:[NSPredicate predicateWithBlock:^BOOL(id obj, NSDictionary *bindings) {
+
+        for (Class cls in blacklistClasses) {
+            if ([obj isKindOfClass:cls]) {
+                return NO;
+            }
+        }
+
+        return YES;
+    }]];
+    %orig(filteredObjects);
+}
+
+%end
 
 /****************************** 评论标签 ************************************/
 
