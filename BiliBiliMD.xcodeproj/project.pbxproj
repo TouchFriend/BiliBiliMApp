@@ -37,6 +37,8 @@
 		BF0D03592DEDA95900115365 /* AntiAntiDebug.m in Sources */ = {isa = PBXBuildFile; fileRef = BF0D03582DEDA95900115365 /* AntiAntiDebug.m */; };
 		BF0D03602DEDA95900115365 /* BiliBiliMDDylib.h in Headers */ = {isa = PBXBuildFile; fileRef = BF0D035F2DEDA95900115365 /* BiliBiliMDDylib.h */; };
 		BF0D03622DEDA95900115365 /* BiliBiliMDDylib.m in Sources */ = {isa = PBXBuildFile; fileRef = BF0D03612DEDA95900115365 /* BiliBiliMDDylib.m */; };
+		BF50228F2FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.m in Sources */ = {isa = PBXBuildFile; fileRef = BF50228E2FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.m */; };
+		BF5022902FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.h in Headers */ = {isa = PBXBuildFile; fileRef = BF50228D2FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.h */; };
 		BFB4F2E12F03FB1C004F7292 /* libroot.a in Frameworks */ = {isa = PBXBuildFile; fileRef = BFB4F2E02F03FB1C004F7292 /* libroot.a */; };
 		BFD5DF652FD7EC75002A1226 /* NJMineDataItem.m in Sources */ = {isa = PBXBuildFile; fileRef = BFD5DEA62FD7EC74002A1226 /* NJMineDataItem.m */; };
 		BFD5DF662FD7EC75002A1226 /* NJLogger.mm in Sources */ = {isa = PBXBuildFile; fileRef = BFD5DEA02FD7EC74002A1226 /* NJLogger.mm */; };
@@ -399,6 +401,8 @@
 		BF0D03582DEDA95900115365 /* AntiAntiDebug.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AntiAntiDebug.m; sourceTree = "<group>"; };
 		BF0D035F2DEDA95900115365 /* BiliBiliMDDylib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BiliBiliMDDylib.h; sourceTree = "<group>"; };
 		BF0D03612DEDA95900115365 /* BiliBiliMDDylib.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BiliBiliMDDylib.m; sourceTree = "<group>"; };
+		BF50228D2FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJLiveIndexFeedSmallCardV1Entity.h; sourceTree = "<group>"; };
+		BF50228E2FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJLiveIndexFeedSmallCardV1Entity.m; sourceTree = "<group>"; };
 		BFB4F2E02F03FB1C004F7292 /* libroot.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libroot.a; path = ../../../../../../../opt/theos/vendor/lib/libroot.a; sourceTree = "<group>"; };
 		BFD5DDF42FD7EC74002A1226 /* NSBundle+NJBundleCategory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSBundle+NJBundleCategory.h"; sourceTree = "<group>"; };
 		BFD5DDF52FD7EC74002A1226 /* NSBundle+NJBundleCategory.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NSBundle+NJBundleCategory.m"; sourceTree = "<group>"; };
@@ -506,7 +510,7 @@
 		BFD5DE692FD7EC74002A1226 /* NJLiveSecondGetListDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJLiveSecondGetListDataItem.h; sourceTree = "<group>"; };
 		BFD5DE6A2FD7EC74002A1226 /* NJLiveSecondGetListDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJLiveSecondGetListDataItem.m; sourceTree = "<group>"; };
 		BFD5DE6C2FD7EC74002A1226 /* NJLiveDetailAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJLiveDetailAd.mm; sourceTree = "<group>"; };
-		BFD5DE6D2FD7EC74002A1226 /* NJLiveDetailAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJLiveDetailAd.xm; sourceTree = "<group>"; };
+		BFD5DE6D2FD7EC74002A1226 /* NJLiveDetailAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJLiveDetailAd.xm; sourceTree = "<group>"; };
 		BFD5DE6F2FD7EC74002A1226 /* NJRcmdBannerIPadV8Entry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdBannerIPadV8Entry.h; sourceTree = "<group>"; };
 		BFD5DE702FD7EC74002A1226 /* NJRcmdBannerIPadV8Entry.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJRcmdBannerIPadV8Entry.m; sourceTree = "<group>"; };
 		BFD5DE712FD7EC74002A1226 /* NJRcmdBannerV8Entry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdBannerV8Entry.h; sourceTree = "<group>"; };
@@ -528,7 +532,7 @@
 		BFD5DE812FD7EC74002A1226 /* NJRcmdSmallCoverV9Entry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdSmallCoverV9Entry.h; sourceTree = "<group>"; };
 		BFD5DE822FD7EC74002A1226 /* NJRcmdSmallCoverV9Entry.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJRcmdSmallCoverV9Entry.m; sourceTree = "<group>"; };
 		BFD5DE842FD7EC74002A1226 /* NJRcmdAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJRcmdAd.mm; sourceTree = "<group>"; };
-		BFD5DE852FD7EC74002A1226 /* NJRcmdAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJRcmdAd.xm; sourceTree = "<group>"; };
+		BFD5DE852FD7EC74002A1226 /* NJRcmdAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJRcmdAd.xm; sourceTree = "<group>"; };
 		BFD5DE862FD7EC74002A1226 /* NJRcmdCardDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdCardDataItem.h; sourceTree = "<group>"; };
 		BFD5DE872FD7EC74002A1226 /* NJRcmdCardDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJRcmdCardDataItem.m; sourceTree = "<group>"; };
 		BFD5DE892FD7EC74002A1226 /* NJSkinDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSkinDataItem.h; sourceTree = "<group>"; };
@@ -1084,6 +1088,8 @@
 				BFD5DE622FD7EC74002A1226 /* NJLiveIndexFeedCardEntity.m */,
 				BFD5DE632FD7EC74002A1226 /* NJLiveIndexFeedCardHandler.h */,
 				BFD5DE642FD7EC74002A1226 /* NJLiveIndexFeedCardHandler.m */,
+				BF50228D2FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.h */,
+				BF50228E2FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.m */,
 			);
 			path = Entity;
 			sourceTree = "<group>";
@@ -1610,6 +1616,7 @@
 				BF0D03312DEDA95900115365 /* MDCycriptManager.h in Headers */,
 				BF0D03352DEDA95900115365 /* MDMethodTrace.h in Headers */,
 				BF0D03522DEDA95900115365 /* LLDBTools.h in Headers */,
+				BF5022902FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.h in Headers */,
 				BF0D03602DEDA95900115365 /* BiliBiliMDDylib.h in Headers */,
 				BF0D032D2DEDA95900115365 /* MDConfigManager.h in Headers */,
 				BFDA21812E65CD7300E3249E /* fishhook.h in Headers */,
@@ -2084,6 +2091,7 @@
 				BFD5DFE52FD7EC75002A1226 /* NJHotTopicAd.mm in Sources */,
 				BFD5DFE62FD7EC75002A1226 /* SVProgressAnimatedView.m in Sources */,
 				BFD5DFE72FD7EC75002A1226 /* NJStoryDataDispatcher.m in Sources */,
+				BF50228F2FDD97E400EB0F2A /* NJLiveIndexFeedSmallCardV1Entity.m in Sources */,
 				BFD5DFE82FD7EC75002A1226 /* NJPlaybackRateWriteMemoryTool.m in Sources */,
 				BFD5DFE92FD7EC75002A1226 /* SSZipArchive.m in Sources */,
 				BFD5DFEA2FD7EC75002A1226 /* NJInlineSettingViewController.m in Sources */,

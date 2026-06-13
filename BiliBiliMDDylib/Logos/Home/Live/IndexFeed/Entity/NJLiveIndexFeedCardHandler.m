@@ -10,6 +10,7 @@
 #import "NJLiveIndexFeedBannerV1Entity.h"
 #import "NJLiveIndexFeedBannerV2Entity.h"
 #import "NJLiveIndexFeedActivityCardV1Entity.h"
+#import "NJLiveIndexFeedSmallCardV1Entity.h"
 
 @interface NJLiveIndexFeedCardHandler ()
 
@@ -85,6 +86,7 @@
             [NJLiveIndexFeedBannerV1Entity class],          // banner_v1
             [NJLiveIndexFeedBannerV2Entity class],          // banner_v2
             [NJLiveIndexFeedActivityCardV1Entity class],    // 活动
+            [NJLiveIndexFeedSmallCardV1Entity class],       // 小卡片v1
         ];
     }
     return _cardEntityClasses;
