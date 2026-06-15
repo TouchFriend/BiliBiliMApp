@@ -66,7 +66,7 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BBPlayerNetworkPlayerItemRecorder; @class BAPIAdV1SourceContentDto; @class BAPIAppViewuniteV1ViewEndPageReply; @class BBAdUGCContext; @class BBPlayerToastContainerWidget; @class BFCCommentListVM; @class BAPIAppViewuniteCommonRelates; @class BBAdCommonBaseModel; @class BAPIAppViewuniteCommonModule; @class BAPIAppViewuniteV1IntroductionTab; @class BAPIAppViewuniteV1RelatesFeedReply; 
+@class BFCCommentListVM; @class BAPIAppViewuniteV1IntroductionTab; @class BBPlayerNetworkPlayerItemRecorder; @class BAPIAppViewuniteV1ViewEndPageReply; @class BBAdCommonBaseModel; @class BBPlayerToastContainerWidget; @class BAPIAppViewuniteCommonRelates; @class BAPIAppViewuniteV1RelatesFeedReply; @class BAPIAdV1SourceContentDto; @class BAPIAppViewuniteCommonModule; @class BBAdUGCContext; 
 
 
 #line 45 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Detail/NJDetailAd.xm"

@@ -11,6 +11,7 @@
         BAPIAppDynamicV2ModuleOpusSummary：作品摘要
         BAPIAppDynamicV2ModuleAdditional：额外模块，比如UP主的推荐。 moduleType:8
         BAPIAppDynamicV2ModuleDynamic: 转发的动态信息。moduleType:4
+        BAPIAppDynamicV2ModuleBanner: banner模块，比如你可能感兴趣的UP主。moduleType:15
             
  BAPIAppDynamicV2ModuleAdditional：额外模块
     BAPIAppDynamicV2AdditionalPGC：
@@ -25,6 +26,9 @@
  
  BAPIAppDynamicV2AdditionCommon: 通用类型，比如相关游戏
     相关游戏: type: "8", card_type: "game"
+ 
+ BAPIAppDynamicV2ModuleBanner: banner模块
+    BAPIAppDynamicV2ModuleBannerUser: 你可能感兴趣的UP主
  
  */
 
@@ -193,6 +197,10 @@
     // @(4),    module_dynamic: 转发的动态模块
     if (self.moduleType == 4) {
         return [self.moduleDynamic nj_isFilter];
+    }
+    // @(15),    module_banner: banner模块，比如你可能感兴趣的UP主
+    if (self.moduleType == 15) {
+        return YES;
     }
     return NO;
 }
