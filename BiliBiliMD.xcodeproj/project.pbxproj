@@ -2176,7 +2176,7 @@
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-weak_library",
-					"$(MonkeyDevPath)/Frameworks/libsubstrate.dylib",
+					"$(MonkeyDevPath)/Frameworks/libellekit.dylib",
 					"-lcycript",
 					"-framework",
 					LookinServer,
@@ -2248,7 +2248,7 @@
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-weak_library",
-					"$(MonkeyDevPath)/Frameworks/libsubstrate.dylib",
+					"$(MonkeyDevPath)/Frameworks/libellekit.dylib",
 				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "BiliBiliMDDylib/Logos/Tool/BiliBiliTweak-Bridging-Header.h";
