@@ -12,7 +12,12 @@
         BAPIAppDynamicV2ModuleAdditional：额外模块，比如UP主的推荐。 moduleType:8
         BAPIAppDynamicV2ModuleDynamic: 转发的动态信息。moduleType:4
         BAPIAppDynamicV2ModuleBanner: banner模块，比如你可能感兴趣的UP主。moduleType:15
-            
+ 
+    BAPIAppDynamicV2Extend：扩展信息
+        BAPIAppDynamicV2RepostExtraInfo: 转发额外信息
+ 
+// **************** 模块信息 ****************
+ 
  BAPIAppDynamicV2ModuleAdditional：额外模块
     BAPIAppDynamicV2AdditionalPGC：
     BAPIAppDynamicV2AdditionGoods：商品, type:2
@@ -29,6 +34,17 @@
  
  BAPIAppDynamicV2ModuleBanner: banner模块
     BAPIAppDynamicV2ModuleBannerUser: 你可能感兴趣的UP主
+ 
+ // **************** 模块信息 ****************
+
+ // **************** 扩展信息 ****************
+
+ BAPIAppDynamicV2RepostExtraInfo: 转发额外信息
+    adcmId: 广告id
+ 
+ // **************** 扩展信息 ****************
+
+ 
  
  */
 
@@ -136,8 +152,6 @@
 
 @end
 
-@class BAPIAppDynamicV2DynamicItem;
-
 // 转发的动态信息
 @interface BAPIAppDynamicV2ModuleDynamic : NSObject
 
@@ -207,10 +221,32 @@
 
 %end
 
+/// 转发额外信息
+@interface BAPIAppDynamicV2RepostExtraInfo : NSObject
+
+/// 广告id
+@property (copy, nonatomic) NSString *adcmId;
+
+@end
+
+/// 扩展信息
+@interface BAPIAppDynamicV2Extend : NSObject
+
+/// 转发额外信息
+@property (retain, nonatomic) BAPIAppDynamicV2RepostExtraInfo *repostExtraInfo;
+/// 是否有转发额外信息
+@property (nonatomic) BOOL hasRepostExtraInfo;
+
+@end
+
+/// 卡片信息
 @interface BAPIAppDynamicV2DynamicItem : NSObject
 
 /// 模块数据
 @property (retain, nonatomic) NSMutableArray *modulesArray;
+/// 扩展信息
+@property (retain, nonatomic) BAPIAppDynamicV2Extend *extend;
+
 
 /// 是否过滤
 /// @return YES:过滤，NO：不过滤
@@ -240,6 +276,10 @@
             isFilter = YES;
             break;
         }
+    }
+    // 有转发额外信息，也就是有广告
+    if (self.extend.hasRepostExtraInfo) {
+        isFilter = YES;
     }
     return isFilter;
 }
