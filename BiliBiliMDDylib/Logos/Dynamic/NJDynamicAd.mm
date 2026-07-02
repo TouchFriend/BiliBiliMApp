@@ -76,7 +76,7 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BAPIAppDynamicV2DynamicItem; @class BAPIAppDynamicV2AdditionCommon; @class BAPIAppDynamicV2ModuleDynamic; @class BAPIAppDynamicV2Module; @class BAPIAppDynamicV2DynTabReply; @class BAPIAppDynamicV2DynamicList; @class BAPIAppDynamicV2ModuleAdditional; 
+@class BAPIAppDynamicV2ModuleDynamic; @class BAPIAppDynamicV2DynTabReply; @class BAPIAppDynamicV2Module; @class BAPIAppDynamicV2AdditionCommon; @class BAPIAppDynamicV2DynamicItem; @class BAPIAppDynamicV2ModuleAdditional; @class BAPIAppDynamicV2DynamicList; 
 
 
 #line 55 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Dynamic/NJDynamicAd.xm"

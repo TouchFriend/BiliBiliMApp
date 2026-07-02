@@ -174,10 +174,10 @@
 %hook BBLiveVerticalCenterBar
 
 // 顶部吊坠
-- (void)layoutTopPendantContainerView {
-    [self.topPendantContainerView removeFromSuperview];
-    self.topPendantContainerView = nil;
-}
+//- (void)layoutTopPendantContainerView {
+//    [self.topPendantContainerView removeFromSuperview];
+//    self.topPendantContainerView = nil;
+//}
 
 // 弹幕下面的购物推荐卡
 - (void)_showShoppingRecommendViewWithInfo:(id)info completion:(id)completion {
@@ -193,9 +193,13 @@
 %hook BBLiveTopPendantContainerView
 
 - (void)didMoveToSuperview {
-    if (self.superview) {
-        [self removeFromSuperview];
-    }
+    self.hidden = YES;
+    %orig;
+}
+
+- (void)setHidden:(BOOL)hidden {
+    hidden = YES;
+    %orig;
 }
 
 %end
