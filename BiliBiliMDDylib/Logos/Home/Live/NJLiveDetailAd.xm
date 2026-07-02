@@ -173,12 +173,6 @@
 
 %hook BBLiveVerticalCenterBar
 
-// 顶部吊坠
-//- (void)layoutTopPendantContainerView {
-//    [self.topPendantContainerView removeFromSuperview];
-//    self.topPendantContainerView = nil;
-//}
-
 // 弹幕下面的购物推荐卡
 - (void)_showShoppingRecommendViewWithInfo:(id)info completion:(id)completion {
 }
