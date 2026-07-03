@@ -11,6 +11,7 @@
 #import "NJStoryScrollGuideStage.h"
 #import "NJCommonDefine.h"
 #import "NJStoryDataDispatcherStage.h"
+#import "NJStoryCartStage.h"
 
 @interface NJStoryPipeline ()
 
@@ -76,6 +77,7 @@
         _stageClasses = @[[NJStoryDataDispatcherStage class],       // 数据分发器
                           [NJStoryCreativeEntranceStage class],     // 搜索框
                           [NJStoryScrollGuideStage class],          // 上滑提示
+                          [NJStoryCartStage class],                 // 购物车广告
         ];
     }
     return _stageClasses;

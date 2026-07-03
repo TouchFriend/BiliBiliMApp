@@ -338,6 +338,8 @@
 		BF38AC432FF61545006845F1 /* NJTabDataItem.h in Headers */ = {isa = PBXBuildFile; fileRef = BF38AA4D2FF61545006845F1 /* NJTabDataItem.h */; };
 		BF38AC442FF61545006845F1 /* NJRcmdCmV1Entry.h in Headers */ = {isa = PBXBuildFile; fileRef = BF38AA2F2FF61545006845F1 /* NJRcmdCmV1Entry.h */; };
 		BF38AC452FF61545006845F1 /* NJRcmdBannerIPadV8Entry.h in Headers */ = {isa = PBXBuildFile; fileRef = BF38AA232FF61545006845F1 /* NJRcmdBannerIPadV8Entry.h */; };
+		BF4F6A542FF7541C00601CE5 /* NJStoryCartStage.m in Sources */ = {isa = PBXBuildFile; fileRef = BF4F6A532FF7541C00601CE5 /* NJStoryCartStage.m */; };
+		BF4F6A552FF7541C00601CE5 /* NJStoryCartStage.h in Headers */ = {isa = PBXBuildFile; fileRef = BF4F6A522FF7541C00601CE5 /* NJStoryCartStage.h */; };
 		BFB4F2E12F03FB1C004F7292 /* libroot.a in Frameworks */ = {isa = PBXBuildFile; fileRef = BFB4F2E02F03FB1C004F7292 /* libroot.a */; };
 		BFDA21812E65CD7300E3249E /* fishhook.h in Headers */ = {isa = PBXBuildFile; fileRef = BFDA217F2E65CD7300E3249E /* fishhook.h */; };
 		BFDA21822E65CD7300E3249E /* fishhook.c in Sources */ = {isa = PBXBuildFile; fileRef = BFDA21802E65CD7300E3249E /* fishhook.c */; };
@@ -723,6 +725,8 @@
 		BF38AB142FF61545006845F1 /* NJPluginInfo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJPluginInfo.m; sourceTree = "<group>"; };
 		BF38AB152FF61545006845F1 /* NJSettingCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSettingCache.h; sourceTree = "<group>"; };
 		BF38AB162FF61545006845F1 /* NJSettingCache.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJSettingCache.m; sourceTree = "<group>"; };
+		BF4F6A522FF7541C00601CE5 /* NJStoryCartStage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryCartStage.h; sourceTree = "<group>"; };
+		BF4F6A532FF7541C00601CE5 /* NJStoryCartStage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJStoryCartStage.m; sourceTree = "<group>"; };
 		BFB4F2E02F03FB1C004F7292 /* libroot.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libroot.a; path = ../../../../../../../opt/theos/vendor/lib/libroot.a; sourceTree = "<group>"; };
 		BFDA217F2E65CD7300E3249E /* fishhook.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = fishhook.h; sourceTree = "<group>"; };
 		BFDA21802E65CD7300E3249E /* fishhook.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = fishhook.c; sourceTree = "<group>"; };
@@ -967,6 +971,8 @@
 				BF38A9D82FF61545006845F1 /* NJStoryDataDispatcherStage.m */,
 				BF38A9D92FF61545006845F1 /* NJStoryScrollGuideStage.h */,
 				BF38A9DA2FF61545006845F1 /* NJStoryScrollGuideStage.m */,
+				BF4F6A522FF7541C00601CE5 /* NJStoryCartStage.h */,
+				BF4F6A532FF7541C00601CE5 /* NJStoryCartStage.m */,
 			);
 			path = Stage;
 			sourceTree = "<group>";
@@ -1772,6 +1778,7 @@
 				BF38AC392FF61545006845F1 /* NJSettingDefine.h in Headers */,
 				BF38AC3A2FF61545006845F1 /* MASViewAttribute.h in Headers */,
 				BF38AC3B2FF61545006845F1 /* NJAppCompatibleDispatcher.h in Headers */,
+				BF4F6A552FF7541C00601CE5 /* NJStoryCartStage.h in Headers */,
 				BF38AC3C2FF61545006845F1 /* NJRcmdCardDataItem.h in Headers */,
 				BF38AC3D2FF61545006845F1 /* NJDiskCacheManager.h in Headers */,
 				BF38AC3E2FF61545006845F1 /* NJAppCompatible_8_41_0_Handler.h in Headers */,
@@ -2069,6 +2076,7 @@
 				BF38AB8E2FF61545006845F1 /* NJAppCompatible_8_41_0_Handler.m in Sources */,
 				BF38AB8F2FF61545006845F1 /* NJAccount.mm in Sources */,
 				BF38AB902FF61545006845F1 /* NJPlaybackRateWriteMemoryTool.m in Sources */,
+				BF4F6A542FF7541C00601CE5 /* NJStoryCartStage.m in Sources */,
 				BF38AB912FF61545006845F1 /* NJSettingSeparatorHeaderView.m in Sources */,
 				BF38AB922FF61545006845F1 /* UIViewController+NJFind.m in Sources */,
 				BF38AB932FF61545006845F1 /* NJDailyTaskManager.m in Sources */,

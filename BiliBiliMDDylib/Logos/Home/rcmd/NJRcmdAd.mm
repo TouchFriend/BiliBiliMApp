@@ -28,7 +28,7 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BFCPushGuideSheetView; @class BFCRestrictedModeTeenagersAlertView; @class BFCStoreScorePopupManager; @class BBPegasusViewController; @class BBPhoneTabBarBubbleView; 
+@class BFCStoreScorePopupManager; @class BBPhoneTabBarBubbleView; @class BFCPushGuideSheetView; @class BBPegasusViewController; @class BFCRestrictedModeTeenagersAlertView; 
 
 
 #line 7 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Home/Rcmd/NJRcmdAd.xm"
