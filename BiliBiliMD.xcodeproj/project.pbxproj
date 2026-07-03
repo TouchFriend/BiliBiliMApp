@@ -432,7 +432,7 @@
 		BF38A9C32FF61545006845F1 /* NJDefaultPlaybackRate.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDefaultPlaybackRate.mm; sourceTree = "<group>"; };
 		BF38A9C42FF61545006845F1 /* NJDefaultPlaybackRate.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDefaultPlaybackRate.xm; sourceTree = "<group>"; };
 		BF38A9C52FF61545006845F1 /* NJPlaybackRate.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJPlaybackRate.mm; sourceTree = "<group>"; };
-		BF38A9C62FF61545006845F1 /* NJPlaybackRate.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJPlaybackRate.xm; sourceTree = "<group>"; };
+		BF38A9C62FF61545006845F1 /* NJPlaybackRate.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJPlaybackRate.xm; sourceTree = "<group>"; };
 		BF38A9C72FF61545006845F1 /* NJPlaybackRateWriteMemoryTool.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJPlaybackRateWriteMemoryTool.h; sourceTree = "<group>"; };
 		BF38A9C82FF61545006845F1 /* NJPlaybackRateWriteMemoryTool.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJPlaybackRateWriteMemoryTool.m; sourceTree = "<group>"; };
 		BF38A9CA2FF61545006845F1 /* NJStoryDataDispatcher.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryDataDispatcher.h; sourceTree = "<group>"; };
@@ -458,9 +458,9 @@
 		BF38A9E02FF61545006845F1 /* NJStoryPipeline.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryPipeline.h; sourceTree = "<group>"; };
 		BF38A9E12FF61545006845F1 /* NJStoryPipeline.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJStoryPipeline.m; sourceTree = "<group>"; };
 		BF38A9E32FF61545006845F1 /* NJDetailAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDetailAd.mm; sourceTree = "<group>"; };
-		BF38A9E42FF61545006845F1 /* NJDetailAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDetailAd.xm; sourceTree = "<group>"; };
+		BF38A9E42FF61545006845F1 /* NJDetailAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJDetailAd.xm; sourceTree = "<group>"; };
 		BF38A9E52FF61545006845F1 /* NJDetailPlayerAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDetailPlayerAd.mm; sourceTree = "<group>"; };
-		BF38A9E62FF61545006845F1 /* NJDetailPlayerAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDetailPlayerAd.xm; sourceTree = "<group>"; };
+		BF38A9E62FF61545006845F1 /* NJDetailPlayerAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJDetailPlayerAd.xm; sourceTree = "<group>"; };
 		BF38A9E72FF61545006845F1 /* NJShareChannelsDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJShareChannelsDataItem.h; sourceTree = "<group>"; };
 		BF38A9E82FF61545006845F1 /* NJShareChannelsDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJShareChannelsDataItem.m; sourceTree = "<group>"; };
 		BF38A9E92FF61545006845F1 /* NJUpperRcmdDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJUpperRcmdDataItem.h; sourceTree = "<group>"; };
