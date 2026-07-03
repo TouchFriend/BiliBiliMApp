@@ -312,15 +312,6 @@
 
 %end
 
-// 竖屏模式的流量广告，比如[2亿+人都领取过，80G大流量月月享>]
-%hook BBStoryFreeBandWidthComponent
-
-- (void)addFreeBandWidthView {
-
-}
-
-%end
-
 /****************************** 提示 ************************************/
 
 

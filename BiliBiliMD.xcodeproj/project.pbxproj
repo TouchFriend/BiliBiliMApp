@@ -452,7 +452,7 @@
 		BF38A9D92FF61545006845F1 /* NJStoryScrollGuideStage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryScrollGuideStage.h; sourceTree = "<group>"; };
 		BF38A9DA2FF61545006845F1 /* NJStoryScrollGuideStage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJStoryScrollGuideStage.m; sourceTree = "<group>"; };
 		BF38A9DC2FF61545006845F1 /* NJStoryAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJStoryAd.mm; sourceTree = "<group>"; };
-		BF38A9DD2FF61545006845F1 /* NJStoryAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJStoryAd.xm; sourceTree = "<group>"; };
+		BF38A9DD2FF61545006845F1 /* NJStoryAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJStoryAd.xm; sourceTree = "<group>"; };
 		BF38A9DE2FF61545006845F1 /* NJStoryDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryDataItem.h; sourceTree = "<group>"; };
 		BF38A9DF2FF61545006845F1 /* NJStoryDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJStoryDataItem.m; sourceTree = "<group>"; };
 		BF38A9E02FF61545006845F1 /* NJStoryPipeline.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryPipeline.h; sourceTree = "<group>"; };
@@ -531,7 +531,7 @@
 		BF38AA352FF61545006845F1 /* NJRcmdSmallCoverV9Entry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdSmallCoverV9Entry.h; sourceTree = "<group>"; };
 		BF38AA362FF61545006845F1 /* NJRcmdSmallCoverV9Entry.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJRcmdSmallCoverV9Entry.m; sourceTree = "<group>"; };
 		BF38AA382FF61545006845F1 /* NJRcmdAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJRcmdAd.mm; sourceTree = "<group>"; };
-		BF38AA392FF61545006845F1 /* NJRcmdAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJRcmdAd.xm; sourceTree = "<group>"; };
+		BF38AA392FF61545006845F1 /* NJRcmdAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJRcmdAd.xm; sourceTree = "<group>"; };
 		BF38AA3A2FF61545006845F1 /* NJRcmdCardDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdCardDataItem.h; sourceTree = "<group>"; };
 		BF38AA3B2FF61545006845F1 /* NJRcmdCardDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJRcmdCardDataItem.m; sourceTree = "<group>"; };
 		BF38AA3D2FF61545006845F1 /* NJSkinDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSkinDataItem.h; sourceTree = "<group>"; };
