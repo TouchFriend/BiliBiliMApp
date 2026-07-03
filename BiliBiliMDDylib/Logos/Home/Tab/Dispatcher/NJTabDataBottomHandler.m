@@ -47,6 +47,10 @@
     if (!tabId || ![tabId isKindOfClass:[NSString class]]) {
         return tabData;
     }
+    // 关注
+    if ([tabId isEqualToString:@"dynamic"] && !NJ_DYNAMIC_VALUE) {
+        return nil;
+    }
     // 发布（+号）
     if ([tabId isEqualToString:@"publish"] && !NJ_PUBLISH_VALUE) {
         return nil;

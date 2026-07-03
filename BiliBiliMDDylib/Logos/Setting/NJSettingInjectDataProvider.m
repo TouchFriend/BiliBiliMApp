@@ -25,6 +25,10 @@
                                                             title:@"总开关"
                                                                   on:NJ_MASTER_SWITCH_VALUE
                                                              saveKey:NJ_MASTER_SWITCH_KEY]];
+    [datas addObject:[[NJSettingSwitchViewModel alloc] initWithBizId:NJ_DYNAMIC_BIZ_ID
+                                                           cellId:NJ_SWITCH_CELL_ID
+                                                            title:@"底部栏-关注"
+                                                                  on:NJ_DYNAMIC_VALUE saveKey:NJ_DYNAMIC_KEY]];
     [datas addObject:[[NJSettingSwitchViewModel alloc] initWithBizId:NJ_PUBLISH_BIZ_ID
                                                            cellId:NJ_SWITCH_CELL_ID
                                                             title:@"底部栏-发布(+)"

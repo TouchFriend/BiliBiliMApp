@@ -21,6 +21,8 @@
 // bizId
 // 总开关
 #define NJ_MASTER_SWITCH_BIZ_ID @"masterSwitch"
+// 底部栏-关注
+#define NJ_DYNAMIC_BIZ_ID @"dynamic"
 // 底部栏-发布(+)
 #define NJ_PUBLISH_BIZ_ID @"publish"
 // 底部栏-会员购

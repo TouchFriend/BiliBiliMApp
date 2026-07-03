@@ -51,6 +51,12 @@ NS_ASSUME_NONNULL_BEGIN
 #define NJ_MASTER_SWITCH_VALUE (![NJ_SETTING_CACHE containsObjectForKey:NJ_MASTER_SWITCH_KEY] || \
 [(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_MASTER_SWITCH_KEY] boolValue])
 
+/// 底部栏-关注
+#define NJ_DYNAMIC_KEY @"NJ_DYNAMIC_KEY"
+/// 底部栏-关注的值
+#define NJ_DYNAMIC_VALUE (![NJ_SETTING_CACHE containsObjectForKey:NJ_DYNAMIC_KEY] || \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_DYNAMIC_KEY] boolValue])
+
 /// 底部栏-发布(+)
 #define NJ_PUBLISH_KEY @"NJ_PUBLISH_KEY"
 /// 底部栏-发布(+)的值
