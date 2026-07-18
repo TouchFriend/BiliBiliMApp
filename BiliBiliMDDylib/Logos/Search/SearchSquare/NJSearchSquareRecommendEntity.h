@@ -9,6 +9,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
+/// 搜索发现
 @interface NJSearchSquareRecommendEntity : NJSearchSquareCardEntity
 
 @end

@@ -8,6 +8,7 @@
 #import "NJSearchSquareCardHandler.h"
 #import "NJSearchSquareCardEntity.h"
 #import "NJSearchSquareRecommendEntity.h"
+#import "NJSearchSquareTrendingEntity.h"
 
 @interface NJSearchSquareCardHandler ()
 
@@ -80,6 +81,7 @@
 - (NSArray<Class> *)cardEntityClasses {
     if (!_cardEntityClasses) {
         _cardEntityClasses = @[[NJSearchSquareRecommendEntity class],   // 搜索发现
+                               [NJSearchSquareTrendingEntity class],    // bilibili热搜
         ];
     }
     return _cardEntityClasses;
