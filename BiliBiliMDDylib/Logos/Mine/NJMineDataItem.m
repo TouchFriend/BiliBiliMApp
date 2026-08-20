@@ -8,11 +8,12 @@
 #import "NJMineDataItem.h"
 #import "NJCommonDefine.h"
 #import "NJMineDataHandler.h"
+#import "NJMinePipeline.h"
 
 @interface NJMineDataItem ()
 
-/// 数据处理器
-@property (nonatomic, strong) NJMineDataHandler *dataHandler;
+/// 流水线
+@property (nonatomic, strong) NJMinePipeline *pipeline;
 
 
 @end
@@ -32,7 +33,7 @@
 #pragma mark - Do Init
 
 - (void)doInit {
-    self.dataHandler = [[NJMineDataHandler alloc] init];
+    self.pipeline = [[NJMinePipeline alloc] init];
 }
 
 #pragma mark - Override Methods
@@ -49,12 +50,10 @@
                                                      error:&error];
     if ([jsonObject isKindOfClass:[NSMutableDictionary class]]) {
         NSMutableDictionary *allDataDic = (NSMutableDictionary *)jsonObject;
-        if ([allDataDic[@"data"][@"sections_v2"] isKindOfClass:[NSMutableArray class]] &&
-            !NJ_UNUSED_SERVICE_VALUE) {
-            NSMutableArray *dataArr = allDataDic[@"data"][@"sections_v2"];
-            NSArray *dataHandled = [self.dataHandler handleData:dataArr];
-            [dataArr removeAllObjects];
-            [dataArr addObjectsFromArray:dataHandled];
+        if ([allDataDic[@"data"] isKindOfClass:[NSMutableDictionary class]]) {
+            NSMutableDictionary *dataDic = allDataDic[@"data"];
+            NSDictionary *dataHandled = [self.pipeline handleData:dataDic];
+            allDataDic[@"data"] = dataHandled;
         }
         NSError *serializationError = nil;
         // 序列化为 JSON Data

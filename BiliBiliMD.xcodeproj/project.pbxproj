@@ -39,6 +39,12 @@
 		BF0D03622DEDA95900115365 /* BiliBiliMDDylib.m in Sources */ = {isa = PBXBuildFile; fileRef = BF0D03612DEDA95900115365 /* BiliBiliMDDylib.m */; };
 		BF2357CB300B8A1600F4474F /* NJSearchSquareTrendingEntity.m in Sources */ = {isa = PBXBuildFile; fileRef = BF2357CA300B8A1600F4474F /* NJSearchSquareTrendingEntity.m */; };
 		BF2357CC300B8A1600F4474F /* NJSearchSquareTrendingEntity.h in Headers */ = {isa = PBXBuildFile; fileRef = BF2357C9300B8A1600F4474F /* NJSearchSquareTrendingEntity.h */; };
+		BF30FB723036EA9E0077C81C /* NJMinePipeline.m in Sources */ = {isa = PBXBuildFile; fileRef = BF30FB713036EA9E0077C81C /* NJMinePipeline.m */; };
+		BF30FB733036EA9E0077C81C /* NJMinePipeline.h in Headers */ = {isa = PBXBuildFile; fileRef = BF30FB703036EA9E0077C81C /* NJMinePipeline.h */; };
+		BF30FB773036EB200077C81C /* NJMineSectionsV2Stage.m in Sources */ = {isa = PBXBuildFile; fileRef = BF30FB763036EB200077C81C /* NJMineSectionsV2Stage.m */; };
+		BF30FB783036EB200077C81C /* NJMineSectionsV2Stage.h in Headers */ = {isa = PBXBuildFile; fileRef = BF30FB753036EB200077C81C /* NJMineSectionsV2Stage.h */; };
+		BF30FB7B303701CC0077C81C /* NJMineModularVipSectionStage.m in Sources */ = {isa = PBXBuildFile; fileRef = BF30FB7A303701CC0077C81C /* NJMineModularVipSectionStage.m */; };
+		BF30FB7C303701CC0077C81C /* NJMineModularVipSectionStage.h in Headers */ = {isa = PBXBuildFile; fileRef = BF30FB79303701CC0077C81C /* NJMineModularVipSectionStage.h */; };
 		BFAC16662FF7E635005CB2F2 /* NJSettingEventManager.m in Sources */ = {isa = PBXBuildFile; fileRef = BFAC15E62FF7E635005CB2F2 /* NJSettingEventManager.m */; };
 		BFAC16672FF7E635005CB2F2 /* NJStoryDataDispatcherStage.m in Sources */ = {isa = PBXBuildFile; fileRef = BFAC15252FF7E635005CB2F2 /* NJStoryDataDispatcherStage.m */; };
 		BFAC16682FF7E635005CB2F2 /* NJPluginInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = BFAC16612FF7E635005CB2F2 /* NJPluginInfo.m */; };
@@ -407,6 +413,12 @@
 		BF0D03612DEDA95900115365 /* BiliBiliMDDylib.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BiliBiliMDDylib.m; sourceTree = "<group>"; };
 		BF2357C9300B8A1600F4474F /* NJSearchSquareTrendingEntity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSearchSquareTrendingEntity.h; sourceTree = "<group>"; };
 		BF2357CA300B8A1600F4474F /* NJSearchSquareTrendingEntity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJSearchSquareTrendingEntity.m; sourceTree = "<group>"; };
+		BF30FB703036EA9E0077C81C /* NJMinePipeline.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJMinePipeline.h; sourceTree = "<group>"; };
+		BF30FB713036EA9E0077C81C /* NJMinePipeline.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJMinePipeline.m; sourceTree = "<group>"; };
+		BF30FB753036EB200077C81C /* NJMineSectionsV2Stage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJMineSectionsV2Stage.h; sourceTree = "<group>"; };
+		BF30FB763036EB200077C81C /* NJMineSectionsV2Stage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJMineSectionsV2Stage.m; sourceTree = "<group>"; };
+		BF30FB79303701CC0077C81C /* NJMineModularVipSectionStage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJMineModularVipSectionStage.h; sourceTree = "<group>"; };
+		BF30FB7A303701CC0077C81C /* NJMineModularVipSectionStage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJMineModularVipSectionStage.m; sourceTree = "<group>"; };
 		BFAC14F12FF7E635005CB2F2 /* NSBundle+NJBundleCategory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSBundle+NJBundleCategory.h"; sourceTree = "<group>"; };
 		BFAC14F22FF7E635005CB2F2 /* NSBundle+NJBundleCategory.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NSBundle+NJBundleCategory.m"; sourceTree = "<group>"; };
 		BFAC14F32FF7E635005CB2F2 /* NSBundle+NJImageLoading.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSBundle+NJImageLoading.h"; sourceTree = "<group>"; };
@@ -517,7 +529,7 @@
 		BFAC156A2FF7E635005CB2F2 /* NJLiveSecondGetListDataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJLiveSecondGetListDataItem.h; sourceTree = "<group>"; };
 		BFAC156B2FF7E635005CB2F2 /* NJLiveSecondGetListDataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJLiveSecondGetListDataItem.m; sourceTree = "<group>"; };
 		BFAC156D2FF7E635005CB2F2 /* NJLiveDetailAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJLiveDetailAd.mm; sourceTree = "<group>"; };
-		BFAC156E2FF7E635005CB2F2 /* NJLiveDetailAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJLiveDetailAd.xm; sourceTree = "<group>"; };
+		BFAC156E2FF7E635005CB2F2 /* NJLiveDetailAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJLiveDetailAd.xm; sourceTree = "<group>"; };
 		BFAC15702FF7E635005CB2F2 /* NJRcmdBannerIPadV8Entry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdBannerIPadV8Entry.h; sourceTree = "<group>"; };
 		BFAC15712FF7E635005CB2F2 /* NJRcmdBannerIPadV8Entry.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJRcmdBannerIPadV8Entry.m; sourceTree = "<group>"; };
 		BFAC15722FF7E635005CB2F2 /* NJRcmdBannerV8Entry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJRcmdBannerV8Entry.h; sourceTree = "<group>"; };
@@ -901,6 +913,17 @@
 			path = fishhook;
 			sourceTree = "<group>";
 		};
+		BF30FB743036EAD80077C81C /* Stage */ = {
+			isa = PBXGroup;
+			children = (
+				BF30FB753036EB200077C81C /* NJMineSectionsV2Stage.h */,
+				BF30FB763036EB200077C81C /* NJMineSectionsV2Stage.m */,
+				BF30FB79303701CC0077C81C /* NJMineModularVipSectionStage.h */,
+				BF30FB7A303701CC0077C81C /* NJMineModularVipSectionStage.m */,
+			);
+			path = Stage;
+			sourceTree = "<group>";
+		};
 		BFAC15042FF7E635005CB2F2 /* Category */ = {
 			isa = PBXGroup;
 			children = (
@@ -1245,10 +1268,13 @@
 		BFAC15A82FF7E635005CB2F2 /* Mine */ = {
 			isa = PBXGroup;
 			children = (
+				BF30FB743036EAD80077C81C /* Stage */,
 				BFAC15A42FF7E635005CB2F2 /* NJMineDataHandler.h */,
 				BFAC15A52FF7E635005CB2F2 /* NJMineDataHandler.m */,
 				BFAC15A62FF7E635005CB2F2 /* NJMineDataItem.h */,
 				BFAC15A72FF7E635005CB2F2 /* NJMineDataItem.m */,
+				BF30FB703036EA9E0077C81C /* NJMinePipeline.h */,
+				BF30FB713036EA9E0077C81C /* NJMinePipeline.m */,
 			);
 			path = Mine;
 			sourceTree = "<group>";
@@ -1670,6 +1696,7 @@
 				BFAC17192FF7E635005CB2F2 /* ViewController+MASAdditions.h in Headers */,
 				BFAC171A2FF7E635005CB2F2 /* SVRadialGradientLayer.h in Headers */,
 				BFAC171B2FF7E635005CB2F2 /* NJDailyTaskManager.h in Headers */,
+				BF30FB733036EA9E0077C81C /* NJMinePipeline.h in Headers */,
 				BFAC171C2FF7E635005CB2F2 /* NJTabDataItem.h in Headers */,
 				BFAC171D2FF7E635005CB2F2 /* UIImageView+BBSFreeDataWebCache.h in Headers */,
 				BFAC171E2FF7E635005CB2F2 /* NJDiskCacheManager.h in Headers */,
@@ -1737,6 +1764,7 @@
 				BFAC175C2FF7E635005CB2F2 /* NJSkinDataItem.h in Headers */,
 				BFAC175D2FF7E635005CB2F2 /* NJSettingCache.h in Headers */,
 				BFAC175E2FF7E635005CB2F2 /* NJMyPrivilegeModel.h in Headers */,
+				BF30FB7C303701CC0077C81C /* NJMineModularVipSectionStage.h in Headers */,
 				BFAC175F2FF7E635005CB2F2 /* SVProgressAnimatedView.h in Headers */,
 				BFAC17602FF7E635005CB2F2 /* NSURL+NJPath.h in Headers */,
 				BFAC17612FF7E635005CB2F2 /* NJStoryDataDispatcher.h in Headers */,
@@ -1772,6 +1800,7 @@
 				BFAC177F2FF7E635005CB2F2 /* mz_strm_wzaes.h in Headers */,
 				BFAC17802FF7E635005CB2F2 /* NJSettingEventManager.h in Headers */,
 				BFAC17812FF7E635005CB2F2 /* NJSearchSquareCardEntity.h in Headers */,
+				BF30FB783036EB200077C81C /* NJMineSectionsV2Stage.h in Headers */,
 				BFAC17822FF7E635005CB2F2 /* BBPlayerObject.h in Headers */,
 				BFAC17832FF7E635005CB2F2 /* View+MASShorthandAdditions.h in Headers */,
 				BFAC17842FF7E635005CB2F2 /* NJInlineSettingModel.h in Headers */,
@@ -1981,6 +2010,7 @@
 				BFAC166C2FF7E635005CB2F2 /* NJCommonDefine.m in Sources */,
 				BFAC166D2FF7E635005CB2F2 /* NJStoryPipeline.m in Sources */,
 				BFAC166E2FF7E635005CB2F2 /* NJDynamicAd.mm in Sources */,
+				BF30FB723036EA9E0077C81C /* NJMinePipeline.m in Sources */,
 				BFAC166F2FF7E635005CB2F2 /* NJDailyTaskManager.m in Sources */,
 				BFAC16702FF7E635005CB2F2 /* mz_strm_zlib.c in Sources */,
 				BFAC16712FF7E635005CB2F2 /* NJSettingBizHandler.m in Sources */,
@@ -2017,6 +2047,7 @@
 				BFAC16902FF7E635005CB2F2 /* NJSettingSkullTableViewCell.m in Sources */,
 				BFAC16912FF7E635005CB2F2 /* NJNetworkService.mm in Sources */,
 				BFAC16922FF7E635005CB2F2 /* NJApiDataItem.m in Sources */,
+				BF30FB773036EB200077C81C /* NJMineSectionsV2Stage.m in Sources */,
 				BFAC16932FF7E635005CB2F2 /* UIImage+NJCategory.m in Sources */,
 				BFAC16942FF7E635005CB2F2 /* NJCommonDefineForSwift.m in Sources */,
 				BFAC16952FF7E635005CB2F2 /* NJRcmdCardDataItem.m in Sources */,
@@ -2050,6 +2081,7 @@
 				BFAC16B12FF7E635005CB2F2 /* NJSkinDataItem.m in Sources */,
 				BFAC16B22FF7E635005CB2F2 /* NJLiveIndexFeedDataItem.m in Sources */,
 				BFAC16B32FF7E635005CB2F2 /* NJHotTopicAd.mm in Sources */,
+				BF30FB7B303701CC0077C81C /* NJMineModularVipSectionStage.m in Sources */,
 				BFAC16B42FF7E635005CB2F2 /* NJShareChannelsDataItem.m in Sources */,
 				BFAC16B52FF7E635005CB2F2 /* NJHotTopicCardHandler.m in Sources */,
 				BFAC16B62FF7E635005CB2F2 /* NJAnimeChannelBannerEntity.m in Sources */,
