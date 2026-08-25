@@ -27,7 +27,7 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BBLiveBaseAppointmentEntryView; @class BBLChronFunctionCard; @class BBLiveFollowCardAlertComponent; @class BBLiveShoppingExplainCardViewModel; @class BBLiveVerticalCenterBar; @class BBLiveBasePopularRankEntryView; @class BBLiveBaseAnimationView; @class BBLiveVerticalTopBar; @class BBLiveChainView; @class BBLiveVerticalPanelViewController; @class BBLiveFullScreenFloatPanelView; @class BBLiveTopRightEntranceManager; @class BBLiveBaseMixedRankEntryView; @class BBLivePoliticalFullScreenTopBar; @class BBLiveTopPendantContainerView; @class LynxView; @class BBLiveBasePopularHotRankEntryView; @class BBLiveFunctionCardTaskManager; @class BBLiveBaseAreaRankEntryView; @class BBLiveBaseAppointmentCardView; @class BBLiveRevenueCardsContentView; 
+@class LynxView; @class BBLiveBaseAreaRankEntryView; @class BBLiveTopPendantContainerView; @class BBLiveVerticalTopBar; @class BBLiveFullScreenFloatPanelView; @class BBLiveBaseAppointmentEntryView; @class BBLiveBaseAppointmentCardView; @class BBLiveVerticalCenterBar; @class BBLiveShoppingExplainCardViewModel; @class BBLiveFollowCardAlertComponent; @class BBLiveVerticalPanelViewController; @class BBLiveBaseAnimationView; @class BBLiveBasePopularHotRankEntryView; @class BBLiveBasePopularRankEntryView; @class BBLiveFunctionCardTaskManager; @class BBLiveTopRightEntranceManager; @class BBLiveChainView; @class BBLChronFunctionCard; @class BBLiveRevenueCardsContentView; @class BBLiveBaseMixedRankEntryView; @class BBLivePoliticalFullScreenTopBar; 
 
 
 #line 6 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Home/Live/NJLiveDetailAd.xm"
