@@ -20,6 +20,11 @@
         return nil;
     }
     
+    // 图文
+    if ([data[@"card_goto"] isEqualToString:@"picture"]) {
+        return nil;
+    }
+    
     // 竖屏模式
     if (!NJ_VERTICAL_SCREEN_MODE_VALUE) {
         if ([data[@"uri"] hasPrefix:@"bilibili://story/"]) {
