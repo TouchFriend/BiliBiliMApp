@@ -25,6 +25,11 @@
         return nil;
     }
     
+    // 漫画
+    if ([data[@"card_goto"] isEqualToString:@"comic"]) {
+        return nil;
+    }
+    
     // 竖屏模式
     if (!NJ_VERTICAL_SCREEN_MODE_VALUE) {
         if ([data[@"uri"] hasPrefix:@"bilibili://story/"]) {
