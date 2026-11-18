@@ -87,6 +87,66 @@ NS_ASSUME_NONNULL_BEGIN
 #define NJ_VERTICAL_SCREEN_MODE_VALUE ([NJ_SETTING_CACHE containsObjectForKey:NJ_VERTICAL_SCREEN_MODE_KEY] && \
 [(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_VERTICAL_SCREEN_MODE_KEY] boolValue])
 
+/// 首页搜索框的关键字
+#define NJ_HOME_SEARCH_BAR_KEYWORD_KEY @"NJ_HOME_SEARCH_BAR_KEYWORD_KEY"
+/// 首页搜索框的关键字的值
+#define NJ_HOME_SEARCH_BAR_KEYWORD_VALUE ([NJ_SETTING_CACHE containsObjectForKey:NJ_HOME_SEARCH_BAR_KEYWORD_KEY] && \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_HOME_SEARCH_BAR_KEYWORD_KEY] boolValue])
+
+/// 搜索结果-搜索发现
+#define NJ_SEARCH_RESULT_RECOMMEND_KEY @"NJ_SEARCH_RESULT_RECOMMEND_KEY"
+/// 搜索结果-搜索发现的值
+#define NJ_SEARCH_RESULT_RECOMMEND_VALUE ([NJ_SETTING_CACHE containsObjectForKey:NJ_SEARCH_RESULT_RECOMMEND_KEY] && \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_SEARCH_RESULT_RECOMMEND_KEY] boolValue])
+
+/// 搜索结果-bilibili热搜
+#define NJ_SEARCH_RESULT_TRENDING_KEY @"NJ_SEARCH_RESULT_TRENDING_KEY"
+/// 搜索结果-bilibili热搜的值
+#define NJ_SEARCH_RESULT_TRENDING_VALUE ([NJ_SETTING_CACHE containsObjectForKey:NJ_SEARCH_RESULT_TRENDING_KEY] && \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_SEARCH_RESULT_TRENDING_KEY] boolValue])
+
+/// 直播-直播间的观看人数
+#define NJ_LIVE_USER_COUNT_KEY @"NJ_LIVE_USER_COUNT_KEY"
+/// 直播-直播间的观看人数的值
+#define NJ_LIVE_USER_COUNT_VALUE ([NJ_SETTING_CACHE containsObjectForKey:NJ_LIVE_USER_COUNT_KEY] && \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_LIVE_USER_COUNT_KEY] boolValue])
+
+/// 直播-收入面板
+#define NJ_LIVE_REVENUE_CARD_KEY @"NJ_LIVE_REVENUE_CARD_KEY"
+/// 直播-收入面板的值
+#define NJ_LIVE_REVENUE_CARD_VALUE ([NJ_SETTING_CACHE containsObjectForKey:NJ_LIVE_REVENUE_CARD_KEY] && \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_LIVE_REVENUE_CARD_KEY] boolValue])
+
+/// 标签-直播
+#define NJ_TAB_LIVE_KEY @"NJ_TAB_LIVE_KEY"
+/// 标签-直播的值
+#define NJ_TAB_LIVE_VALUE (![NJ_SETTING_CACHE containsObjectForKey:NJ_TAB_LIVE_KEY] || \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_TAB_LIVE_KEY] boolValue])
+
+/// 标签-推荐
+#define NJ_TAB_RCMD_KEY @"NJ_TAB_RCMD_KEY"
+/// 标签-推荐的值
+#define NJ_TAB_RCMD_VALUE (![NJ_SETTING_CACHE containsObjectForKey:NJ_TAB_RCMD_KEY] || \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_TAB_RCMD_KEY] boolValue])
+
+/// 标签-热门
+#define NJ_TAB_HOT_KEY @"NJ_TAB_HOT_KEY"
+/// 标签-热门的值
+#define NJ_TAB_HOT_VALUE (![NJ_SETTING_CACHE containsObjectForKey:NJ_TAB_HOT_KEY] || \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_TAB_HOT_KEY] boolValue])
+
+/// 标签-动画
+#define NJ_TAB_BANGUMI_KEY @"NJ_TAB_BANGUMI_KEY"
+/// 标签-动画的值
+#define NJ_TAB_BANGUMI_VALUE (![NJ_SETTING_CACHE containsObjectForKey:NJ_TAB_BANGUMI_KEY] || \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_TAB_BANGUMI_KEY] boolValue])
+
+/// 标签-影视
+#define NJ_TAB_CINEMA_KEY @"NJ_TAB_CINEMA_KEY"
+/// 标签-影视的值
+#define NJ_TAB_CINEMA_VALUE (![NJ_SETTING_CACHE containsObjectForKey:NJ_TAB_CINEMA_KEY] || \
+[(NSNumber *)[NJ_SETTING_CACHE objectForKey:NJ_TAB_CINEMA_KEY] boolValue])
+
 /// --------------------- 设置页面 ---------------------
 
 /// --------------------- 单例 ---------------------

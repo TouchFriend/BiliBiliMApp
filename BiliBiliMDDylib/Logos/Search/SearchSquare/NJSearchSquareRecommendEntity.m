@@ -6,6 +6,7 @@
 //
 
 #import "NJSearchSquareRecommendEntity.h"
+#import "NJCommonDefine.h"
 
 @implementation NJSearchSquareRecommendEntity
 
@@ -14,6 +15,9 @@
 }
 
 - (NSDictionary *)handleData:(NSMutableDictionary *)data {
+    if (NJ_SEARCH_RESULT_RECOMMEND_VALUE) {
+        return data;
+    }
     return nil;
 }
 

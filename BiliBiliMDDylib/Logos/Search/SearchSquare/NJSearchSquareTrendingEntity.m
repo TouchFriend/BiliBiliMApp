@@ -6,6 +6,7 @@
 //
 
 #import "NJSearchSquareTrendingEntity.h"
+#import "NJCommonDefine.h"
 
 @implementation NJSearchSquareTrendingEntity
 
@@ -14,6 +15,9 @@
 }
 
 - (NSDictionary *)handleData:(NSMutableDictionary *)data {
+    if (NJ_SEARCH_RESULT_TRENDING_VALUE) {
+        return data;
+    }
     return nil;
 }
 

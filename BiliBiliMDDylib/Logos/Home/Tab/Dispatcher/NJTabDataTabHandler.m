@@ -6,6 +6,7 @@
 //
 
 #import "NJTabDataTabHandler.h"
+#import "NJCommonDefine.h"
 
 @implementation NJTabDataTabHandler
 
@@ -50,7 +51,24 @@
     if ([uri containsString:@"home_activity_tab"]) {
         return nil;
     }
+    
+    // 隐藏标签
+    NSDictionary<NSString *, NSNumber*> *filterDictionary = [self filterDictionary];
+    NSString *tabId = tabData[@"tab_id"];
+    if (filterDictionary[tabId] && ![filterDictionary[tabId] boolValue]) {
+        return nil;
+    }
     return tabData;
+}
+
+/// 过滤字典
+- (NSDictionary<NSString *, NSNumber*> *)filterDictionary {
+    return @{@"直播tab" : @(NJ_TAB_LIVE_VALUE),                           // 直播
+             @"推荐tab" : @(NJ_TAB_RCMD_VALUE),                           // 推荐
+             @"hottopic" : @(NJ_TAB_HOT_VALUE),                          // 热门
+             @"bangumi" : @(NJ_TAB_BANGUMI_VALUE),                       // 动画
+             @"bilibili://pgc/cinema-tab" : @(NJ_TAB_CINEMA_VALUE),      // 影视
+    };
 }
 
 @end

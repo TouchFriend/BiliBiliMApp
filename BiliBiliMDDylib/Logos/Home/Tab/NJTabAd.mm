@@ -46,6 +46,9 @@ static BAPIAppInterfaceV1DefaultWordsReply* (*_logos_orig$App$BAPIAppInterfaceV1
 
 
 static BAPIAppInterfaceV1DefaultWordsReply* _logos_method$App$BAPIAppInterfaceV1DefaultWordsReply$initWithData$extensionRegistry$error$(_LOGOS_SELF_TYPE_INIT BAPIAppInterfaceV1DefaultWordsReply* __unused self, SEL __unused _cmd, id data, id registry, id * error) _LOGOS_RETURN_RETAINED {
+    if (NJ_HOME_SEARCH_BAR_KEYWORD_VALUE) {
+        return _logos_orig$App$BAPIAppInterfaceV1DefaultWordsReply$initWithData$extensionRegistry$error$(self, _cmd, data, registry, error);
+    }
     BAPIAppInterfaceV1DefaultWordsReply *ret = _logos_orig$App$BAPIAppInterfaceV1DefaultWordsReply$initWithData$extensionRegistry$error$(self, _cmd, data, registry, error);
     ret.show = @"";
     ret.word = @"";
@@ -56,7 +59,7 @@ static BAPIAppInterfaceV1DefaultWordsReply* _logos_method$App$BAPIAppInterfaceV1
 
 
 
-static __attribute__((constructor)) void _logosLocalCtor_5c1794ff(int __unused argc, char __unused **argv, char __unused **envp) {
+static __attribute__((constructor)) void _logosLocalCtor_acb97b70(int __unused argc, char __unused **argv, char __unused **envp) {
     if (NJ_MASTER_SWITCH_VALUE) {
         {Class _logos_class$App$BAPIAppInterfaceV1DefaultWordsReply = objc_getClass("BAPIAppInterfaceV1DefaultWordsReply"); { MSHookMessageEx(_logos_class$App$BAPIAppInterfaceV1DefaultWordsReply, @selector(initWithData:extensionRegistry:error:), (IMP)&_logos_method$App$BAPIAppInterfaceV1DefaultWordsReply$initWithData$extensionRegistry$error$, (IMP*)&_logos_orig$App$BAPIAppInterfaceV1DefaultWordsReply$initWithData$extensionRegistry$error$);}}
     }

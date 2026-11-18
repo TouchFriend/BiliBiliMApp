@@ -17,8 +17,6 @@
 
 @interface NJSettingSkullTableViewCell ()
 
-/// 骷髅图标
-@property (nonatomic, strong) UIImageView *skullImageView;
 /// 标题
 @property (nonatomic, strong, readwrite) UILabel *titleLabel;
 /// 副标题
@@ -63,25 +61,11 @@
     self.backgroundColor = [UIColor nj_colorWithLight:[UIColor whiteColor]
                                                  dark:[UIColor nj_colorWithHexString:@"#FF17181A"]];
 
-    [self setupSkullImageView];
-
     [self setupTitleLabel];
     
     [self setupSubTitleLabel];
     
     [self setupSeparatorView];
-}
-
-- (void)setupSkullImageView {
-    UIImageView *skullImageView = [[UIImageView alloc] init];
-    [self.contentView addSubview:skullImageView];
-    self.skullImageView = skullImageView;
-    self.skullImageView.contentMode = UIViewContentModeScaleAspectFit;
-    [skullImageView mas_makeConstraints:^(MASConstraintMaker *make) {
-        make.size.mas_equalTo(CGSizeMake(25.0, 25.0));
-        make.left.mas_offset(15.0);
-        make.centerY.mas_equalTo(self.contentView);
-    }];
 }
 
 - (void)setupTitleLabel {
@@ -91,7 +75,7 @@
     self.titleLabel.textColor = [UIColor nj_colorWithLight:[UIColor nj_colorWithHexString:@"#18191c"]
                                                       dark:[UIColor nj_colorWithHexString:@"#FFE7E9EB"]];
     [self.titleLabel mas_makeConstraints:^(MASConstraintMaker *make) {
-        make.left.mas_equalTo(self.skullImageView.mas_right).mas_offset(10.0);
+        make.left.mas_offset(15.0);
         make.centerY.mas_equalTo(self.contentView);
     }];
 }
@@ -137,8 +121,6 @@
 - (void)updateUIForCurrentStyle {
     // 调整颜色
     [self updateColorsForCurrentStyle];
-    // 调整图片
-    [self updateImagesForCurrentStyle];
 }
 
 /// 调整颜色
@@ -148,18 +130,6 @@
     } else {
         
     }
-}
-
-/// 调整图片
-- (void)updateImagesForCurrentStyle {
-    if (self.traitCollection.userInterfaceStyle == UIUserInterfaceStyleDark) {
-        NSURL *skullImageUrl = [NSURL fileURLWithPath:NJ_IMAGE_ASSET_PATH(NJ_SETTING_SKULL_DARK_IMAGE)];
-        [self.skullImageView liveSD_setImageWithURL:skullImageUrl];
-    } else {
-        NSURL *skullImageUrl = [NSURL fileURLWithPath:NJ_IMAGE_ASSET_PATH(NJ_SETTING_SKULL_IMAGE)];
-        [self.skullImageView liveSD_setImageWithURL:skullImageUrl];
-    }
-    
 }
 
 

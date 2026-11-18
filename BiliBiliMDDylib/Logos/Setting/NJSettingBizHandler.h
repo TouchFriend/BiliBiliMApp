@@ -9,13 +9,14 @@
 #import "NJSettingSkullViewModel.h"
 #import "NJShareManager.h"
 #import "NJSettingEventManager.h"
+#import "NJSettingSectionViewModel.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
 @interface NJSettingBizHandler : NSObject
 
 /// 要注入的数据
-@property (nonatomic, strong) NSArray<NJSettingSkullViewModel *> *injectDatas;
+@property (nonatomic, strong) NSArray<NJSettingSectionViewModel *> *settingDatas;
 /// 事件管理者
 @property (nonatomic, strong) NJSettingEventManager *eventManager;
 /// 分享数据

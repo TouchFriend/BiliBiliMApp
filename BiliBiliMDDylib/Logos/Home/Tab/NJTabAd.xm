@@ -10,7 +10,7 @@
 
 /// 显示的字
 @property (copy, nonatomic) NSString *show;
-// 关键字
+/// 关键字
 @property (copy, nonatomic) NSString *word;
 
 @end
@@ -18,6 +18,9 @@
 %hook BAPIAppInterfaceV1DefaultWordsReply
 
 - (id)initWithData:(id)data extensionRegistry:(id)registry error:(id *)error {
+    if (NJ_HOME_SEARCH_BAR_KEYWORD_VALUE) {
+        return %orig;
+    }
     BAPIAppInterfaceV1DefaultWordsReply *ret = %orig;
     ret.show = @"";
     ret.word = @"";

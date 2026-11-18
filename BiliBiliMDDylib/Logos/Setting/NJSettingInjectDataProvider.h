@@ -8,12 +8,12 @@
 #import <Foundation/Foundation.h>
 
 NS_ASSUME_NONNULL_BEGIN
-@class NJSettingSkullViewModel, NJInlineSettingModel;
+@class NJSettingSkullViewModel, NJInlineSettingModel, NJSettingSectionViewModel;
 
 @interface NJSettingInjectDataProvider : NSObject
 
-/// 要注入的数据
-- (NSArray<NJSettingSkullViewModel *> *)injectDatas;
+/// 设置数据
+- (NSArray<NJSettingSectionViewModel *> *)settingDatas;
 
 /// 关注的版块数据
 - (NSArray<NJInlineSettingModel *> *)followTabs;

@@ -55,7 +55,7 @@
     self.shareManager = [[NJShareManager alloc] init];
     [self initEventManager];
     self.dataProvider = [[NJSettingInjectDataProvider alloc] init];
-    self.injectDatas = self.dataProvider.injectDatas;
+    self.settingDatas = self.dataProvider.settingDatas;
     self.isRebootTip = NO;
 }
 
