@@ -37,8 +37,7 @@
 		BF0D03592DEDA95900115365 /* AntiAntiDebug.m in Sources */ = {isa = PBXBuildFile; fileRef = BF0D03582DEDA95900115365 /* AntiAntiDebug.m */; };
 		BF0D03602DEDA95900115365 /* BiliBiliMDDylib.h in Headers */ = {isa = PBXBuildFile; fileRef = BF0D035F2DEDA95900115365 /* BiliBiliMDDylib.h */; };
 		BF0D03622DEDA95900115365 /* BiliBiliMDDylib.m in Sources */ = {isa = PBXBuildFile; fileRef = BF0D03612DEDA95900115365 /* BiliBiliMDDylib.m */; };
-		BF2FE55E30D26F9B00BAC41D /* ReflectionMirror in Frameworks */ = {isa = PBXBuildFile; productRef = BF2FE55D30D26F9B00BAC41D /* ReflectionMirror */; };
-		BF2FE57730D2758B00BAC41D /* ReflectionMirror in Frameworks */ = {isa = PBXBuildFile; productRef = BF2FE57630D2758B00BAC41D /* ReflectionMirror */; };
+		BF2FE89F30D2785800BAC41D /* ReflectionMirror in Frameworks */ = {isa = PBXBuildFile; productRef = BF2FE89E30D2785800BAC41D /* ReflectionMirror */; };
 		BF92A07130D268F40032A98E /* NJTabDataTopHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = BF929F6130D268F40032A98E /* NJTabDataTopHandler.h */; };
 		BF92A07230D268F40032A98E /* mz.h in Headers */ = {isa = PBXBuildFile; fileRef = BF929FF530D268F40032A98E /* mz.h */; };
 		BF92A07330D268F40032A98E /* SVRadialGradientLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = BF92A02530D268F40032A98E /* SVRadialGradientLayer.h */; };
@@ -856,14 +855,13 @@
 			files = (
 				BFB4F2E12F03FB1C004F7292 /* libroot.a in Frameworks */,
 				BF09B2692E4DE28100160C03 /* QuartzCore.framework in Frameworks */,
-				BF2FE57730D2758B00BAC41D /* ReflectionMirror in Frameworks */,
 				BF09B2632E4DDEE000160C03 /* Security.framework in Frameworks */,
 				BF09B2652E4DDEF500160C03 /* libiconv.tbd in Frameworks */,
 				BF09B2672E4DDF0A00160C03 /* libz.tbd in Frameworks */,
 				BF0D03212DEDA95900115365 /* JavaScriptCore.framework in Frameworks */,
 				BF0D03252DEDA95900115365 /* UIKit.framework in Frameworks */,
 				BF0D03232DEDA95900115365 /* Foundation.framework in Frameworks */,
-				BF2FE55E30D26F9B00BAC41D /* ReflectionMirror in Frameworks */,
+				BF2FE89F30D2785800BAC41D /* ReflectionMirror in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2077,7 +2075,7 @@
 			name = BiliBiliMDDylib;
 			packageProductDependencies = (
 				BF2FE55D30D26F9B00BAC41D /* ReflectionMirror */,
-				BF2FE57630D2758B00BAC41D /* ReflectionMirror */,
+				BF2FE89E30D2785800BAC41D /* ReflectionMirror */,
 			);
 			productName = BiliBiliMDDylib;
 			productReference = BF0D031B2DEDA95900115365 /* libBiliBiliMDDylib.dylib */;
@@ -2110,7 +2108,7 @@
 			mainGroup = BF0D02FE2DEDA95900115365;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				BF2FE57530D2758B00BAC41D /* XCRemoteSwiftPackageReference "swift-reflection-mirror" */,
+				BF2FE89D30D2785800BAC41D /* XCRemoteSwiftPackageReference "swift-reflection-mirror" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BF0D030B2DEDA95900115365 /* Products */;
@@ -2753,7 +2751,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		BF2FE57530D2758B00BAC41D /* XCRemoteSwiftPackageReference "swift-reflection-mirror" */ = {
+		BF2FE89D30D2785800BAC41D /* XCRemoteSwiftPackageReference "swift-reflection-mirror" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "git@github.com:philipturner/swift-reflection-mirror.git";
 			requirement = {
@@ -2768,9 +2766,9 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = ReflectionMirror;
 		};
-		BF2FE57630D2758B00BAC41D /* ReflectionMirror */ = {
+		BF2FE89E30D2785800BAC41D /* ReflectionMirror */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = BF2FE57530D2758B00BAC41D /* XCRemoteSwiftPackageReference "swift-reflection-mirror" */;
+			package = BF2FE89D30D2785800BAC41D /* XCRemoteSwiftPackageReference "swift-reflection-mirror" */;
 			productName = ReflectionMirror;
 		};
 /* End XCSwiftPackageProductDependency section */
