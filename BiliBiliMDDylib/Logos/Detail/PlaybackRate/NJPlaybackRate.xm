@@ -4,11 +4,12 @@
 #import <CydiaSubstrate/CydiaSubstrate.h>
 #import <dlfcn.h>
 #import "BBPlayerPlayerRateModel.h"
-#import "NJChangePlaybackRateTool.h"
 #import "NJCommonDefine.h"
 #import "BBPlayerObject.h"
 #import "NJPluginInfo.h"
-#import "NJAppCompatibleDispatcher.h"
+#import "BBPlayerObject.h"
+#import <objc/message.h>
+#import "BiliBiliTweak-Swift.h"
 
 %group App
 
@@ -25,7 +26,7 @@
 
 - (void)setPlaybackRate:(float)playbackRate {
     %orig;
-//    NSLog(@"%@:%@-%p-%s-inputPlaybackRate:%lf-changedPlaybackRate:%lf-realPlaybackRate%lf-maxPlaybackRate:%lf", nj_logPrefix, NSStringFromClass([(id)self class]), self, __FUNCTION__, playbackRate, self.playbackRate, self.realPlaybackRate, self.maxPlaybackRate);
+    NSLog(@"%@:%@-%p-%s-inputPlaybackRate:%lf-changedPlaybackRate:%lf-realPlaybackRate:%lf-maxPlaybackRate:%lf", nj_logPrefix, NSStringFromClass([(id)self class]), self, __FUNCTION__, playbackRate, self.playbackRate, self.realPlaybackRate, self.maxPlaybackRate);
 }
 
 %end
@@ -43,86 +44,172 @@
 
 %end
 
-@interface VKSettingViewSelectModel : NSObject // (Swift)
+// [竖屏视频-全屏播放]的播放速度
+
+@interface VKSettingViewTabModel : NSObject
 
 @property (nonatomic, copy) NSString *icon;
+@property (nonatomic) CGSize itemsSize;
+/// 播放速度数组
 @property (nonatomic, copy) NSArray *items;
-@property (nonatomic, strong) NSNumber *nj_isChangeFlag;
+/// 选中索引
+@property (nonatomic) long long selectedIndex;
+@property (nonatomic, copy) NSString *dynamicSelectedString;
+@property (nonatomic) _Bool enableRepeatSelect;
+/// 更改播放速度的闭包
+@property (nonatomic, copy) id selectChangeCallback;
 
 @end
 
-// [竖屏视频-全屏播放]的播放速度
-%hook NSArray
+@interface BBPlayerPlaySettingWidgetV2 : BBPlayerObject
 
-+ (instancetype)arrayWithObjects:(id *)objects count:(NSUInteger)cnt {
-    if (cnt != 6) {
-        return %orig;
+
+@end
+
+%hook BBPlayerPlaySettingWidgetV2
+
+- (id)playbackRate:(id)model {
+
+    // 1. 执行原方法
+    VKSettingViewTabModel *tab = %orig;
+
+    if (!tab) {
+        return nil;
     }
-    NSArray *origArr = %orig(objects, cnt);
-    
-    NSUInteger oldRatesCount = 0;
-    __unsafe_unretained id *oldRates = [NJChangePlaybackRateTool oldPlaybackRatesCArrayWithCount:&oldRatesCount];
-    __autoreleasing id oldRatesCopy[oldRatesCount];
-    for (NSUInteger i = 0; i < oldRatesCount; i++) {
-        oldRatesCopy[i] = oldRates[i];
-    }
-    // 传数组名即可，数组名会退化为指针类型 __autoreleasing id *
-    NSArray *oldRatesArr = %orig(oldRatesCopy, oldRatesCount);
-    if (cnt == 6 && [origArr isEqualToArray:oldRatesArr]) {
-        NSUInteger newRatesCount = 0;
-        __unsafe_unretained id *newRates = [NJChangePlaybackRateTool playbackRatesCArrayWithCount:&newRatesCount];
-        __autoreleasing id newRatesCopy[newRatesCount];
-        for (NSUInteger i = 0; i < newRatesCount; i++) {
-            newRatesCopy[i] = newRates[i];
+
+    // 2. 替换播放速度数组
+    NSArray<NSString *> *rates = @[
+        @"0.5",
+        @"1.0",
+        @"1.25",
+        @"1.5",
+        @"2.0",
+        @"3.0"
+    ];
+
+    // TabModel.items = rates
+    tab.items = rates;
+
+    // 3. 获取当前播放速度
+    BBPlayerContext *context = [self context];
+
+    BBPlayerPlayback *playback = [context playback];
+
+    double currentRate = [playback playbackRate];
+
+    // 4. 重新计算选中索引
+    NSInteger selectedIndex = -1;
+
+    for (NSUInteger i = 0; i < rates.count; i++) {
+
+        double rate = rates[i].floatValue;
+
+        if (rate == currentRate) {
+            selectedIndex = (NSInteger)i;
+            break;
         }
-        NSArray *newRatesArr = %orig(newRatesCopy, newRatesCount);
-        return newRatesArr;
     }
-    return origArr;
+
+    // TabModel.selectedIndex = selectedIndex
+    tab.selectedIndex = selectedIndex;
+
+    // 5. 替换回调
+    __weak typeof(self) weakSelf = self;
+
+    void (^callback)(NSUInteger) = ^(NSUInteger index) {
+
+        __strong typeof(weakSelf) strongSelf = weakSelf;
+
+        if (!strongSelf) {
+            return;
+        }
+
+        if (index >= rates.count) {
+            return;
+        }
+
+        NSString *rateString = rates[index];
+        double newRate = rateString.floatValue;
+
+        // 获取 rateValueServiceProxy
+        id proxy = ((id (*)(id, SEL))objc_msgSend)(
+            strongSelf,
+            @selector(rateValueServiceProxy)
+        );
+
+        // 设置代理播放速度
+        ((void (*)(id, SEL, double))objc_msgSend)(
+            proxy,
+            @selector(setPlaybackRate:),
+            newRate
+        );
+
+        // 获取当前实际播放速度
+        id currentContext = ((id (*)(id, SEL))objc_msgSend)(
+            strongSelf,
+            @selector(context)
+        );
+
+        id currentPlayback = ((id (*)(id, SEL))objc_msgSend)(
+            currentContext,
+            @selector(playback)
+        );
+
+        double oldRate = ((double (*)(id, SEL))objc_msgSend)(
+            currentPlayback,
+            @selector(playbackRate)
+        );
+
+        // 只有播放速度发生变化时，才设置实际播放速度并显示 Toast
+        if (oldRate != newRate) {
+
+            ((void (*)(id, SEL, double))objc_msgSend)(
+                currentPlayback,
+                @selector(setPlaybackRate:),
+                newRate
+            );
+
+            // 显示 Toast
+            id toastService = ((id (*)(id, SEL))objc_msgSend)(
+                currentContext,
+                @selector(toastWidgetService)
+            );
+
+            NSString *toastText = [NSString stringWithFormat:@"%@X", rateString];
+
+            ((void (*)(id, SEL, id))objc_msgSend)(
+                toastService,
+                @selector(showCenterToastWithText:),
+                toastText
+            );
+        }
+
+        // 关闭播放设置弹窗
+        id featureService = ((id (*)(id, SEL))objc_msgSend)(
+            currentContext,
+            @selector(featureWidgetService)
+        );
+
+        ((void (*)(id, SEL, BOOL))objc_msgSend)(
+            featureService,
+            @selector(popWidgetAnimated:),
+            YES
+        );
+    };
+
+    // TabModel.selectChangeCallback = callback
+    tab.selectChangeCallback = callback;
+
+    return tab;
 }
 
 %end
+
 
 %end
 
 %ctor {
     if (NJ_MASTER_SWITCH_VALUE && [NJChangePlaybackRateTool compatibleCurrentSystemVersion]) {
-        %init(App, VKSettingViewSelectModel = objc_getClass("_TtC13VKSettingView11SelectModel"));
+        %init(App, VKSettingViewTabModel = objc_getClass("_TtC13VKSettingView8TabModel"));
     }
-}
-
-// ASLR的偏移量
-intptr_t g_slide;
-
-//保存模块偏移基地址的值
-static void _register_func_for_add_image(const struct mach_header *header, intptr_t slide) {
-    Dl_info image_info;
-    int result = dladdr(header, &image_info);
-    if (result == 0) {
-        NSLog(@"%@ load mach_header failed", nj_logPrefix);
-        return;
-    }
-    //获取当前的可执行文件路径
-    NSString *execName = [[[NSBundle mainBundle] infoDictionary] objectForKey:@"CFBundleExecutable"];
-    NSString *execPath = [[[NSBundle mainBundle] bundlePath] stringByAppendingFormat:@"/%@", execName];
-    if (strcmp([execPath UTF8String], image_info.dli_fname) == 0) {
-        g_slide = slide;
-        NSLog(@"%@ g_slide:0x%lx", nj_logPrefix, g_slide);
-    }
-    
-    //如果需要获取可执行文件中引入的某一个模块(如你加入的XXX.dylib)在内存中的偏移量
-    //则需要判断image_info.dli_fname中是否h包含字符串XXX.dylib
-    // NSString *fname = [NSString stringWithUTF8String:image_info.dli_fname];
-    // if ([fname containsString:@"NJHookSwiftProject.debug.dylib"]) {
-    //     g_slide = slide;
-    //     NSLog(@"[cxzcxz] g_slide:%ld", g_slide);
-    // }
-}
-
-__attribute__((constructor)) static void __init__(void) {
-    _dyld_register_func_for_add_image(_register_func_for_add_image);
-    
-    // 应用兼容
-    NJAppCompatibleDispatcher *dispatcher = [[NJAppCompatibleDispatcher alloc] initWithAslr:g_slide];
-    [dispatcher handle];
 }

@@ -11,8 +11,8 @@
 #import "NJCommonDefine.h"
 #import "UIApplication+NJCategory.h"
 #import "NJInlineSettingViewController.h"
-#import "NJChangePlaybackRateTool.h"
 #import "NJSettingCache.h"
+#import "BiliBiliTweak-Swift.h"
 
 // 官网地址
 #define NJ_OFFICIAL_WEBSITE_URL_STR @"https://github.com/TouchFriend/BiliBiliMApp"
@@ -112,7 +112,7 @@
 - (void)handleDefaultPlaybackRateWithViewModel:(NJSettingSkullViewModel *)viewModel {
     NSString *selectedValue = viewModel.subTitle;
     NSMutableArray<NJInlineSettingModel *> *dataSource = [NSMutableArray array];
-    NSArray<NSString *> *oldPlaybackRates = [NJChangePlaybackRateTool currentPlaybackRates];
+    NSArray<NSString *> *oldPlaybackRates = [NJChangePlaybackRateTool origPlaybackRates];
     for (NSString *rate in oldPlaybackRates) {
         BOOL selected = rate.doubleValue == selectedValue.doubleValue;
         NJInlineSettingModel *model = [[NJInlineSettingModel alloc] initWithTitle:rate bizId:rate selected:selected];
