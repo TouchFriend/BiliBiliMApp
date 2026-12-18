@@ -38,6 +38,7 @@
 		BF0D03602DEDA95900115365 /* BiliBiliMDDylib.h in Headers */ = {isa = PBXBuildFile; fileRef = BF0D035F2DEDA95900115365 /* BiliBiliMDDylib.h */; };
 		BF0D03622DEDA95900115365 /* BiliBiliMDDylib.m in Sources */ = {isa = PBXBuildFile; fileRef = BF0D03612DEDA95900115365 /* BiliBiliMDDylib.m */; };
 		BF2FE89F30D2785800BAC41D /* ReflectionMirror in Frameworks */ = {isa = PBXBuildFile; productRef = BF2FE89E30D2785800BAC41D /* ReflectionMirror */; };
+		BF71A6B330D50BD800CE35A9 /* ReflectionMirror in Frameworks */ = {isa = PBXBuildFile; productRef = BF2FE55D30D26F9B00BAC41D /* ReflectionMirror */; };
 		BF92A07130D268F40032A98E /* NJTabDataTopHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = BF929F6130D268F40032A98E /* NJTabDataTopHandler.h */; };
 		BF92A07230D268F40032A98E /* mz.h in Headers */ = {isa = PBXBuildFile; fileRef = BF929FF530D268F40032A98E /* mz.h */; };
 		BF92A07330D268F40032A98E /* SVRadialGradientLayer.h in Headers */ = {isa = PBXBuildFile; fileRef = BF92A02530D268F40032A98E /* SVRadialGradientLayer.h */; };
@@ -853,6 +854,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF71A6B330D50BD800CE35A9 /* ReflectionMirror in Frameworks */,
 				BFB4F2E12F03FB1C004F7292 /* libroot.a in Frameworks */,
 				BF09B2692E4DE28100160C03 /* QuartzCore.framework in Frameworks */,
 				BF09B2632E4DDEE000160C03 /* Security.framework in Frameworks */,
@@ -2088,7 +2090,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastUpgradeCheck = 1620;
+				LastUpgradeCheck = 2650;
 				TargetAttributes = {
 					BF0D03092DEDA95900115365 = {
 						CreatedOnToolsVersion = 16.2;
@@ -2410,7 +2412,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = E435LNP339;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				ENABLE_BITCODE = NO;
@@ -2484,7 +2485,6 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = YES;
-				DEVELOPMENT_TEAM = E435LNP339;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				ENABLE_BITCODE = NO;
@@ -2554,7 +2554,6 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = E435LNP339;
 				ENABLE_BITCODE = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -2581,7 +2580,6 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = E435LNP339;
 				ENABLE_BITCODE = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -2637,6 +2635,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = E435LNP339;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -2660,6 +2659,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 			};
 			name = Debug;
 		};
@@ -2698,6 +2698,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = E435LNP339;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -2714,6 +2715,8 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
