@@ -51,6 +51,10 @@
     if ([uri containsString:@"home_activity_tab"]) {
         return nil;
     }
+    // 活动版块，比如跨年晚会
+    if ([uri hasPrefix:@"bilibili://browser/"]) {
+        return nil;
+    }
     
     // 隐藏标签
     NSDictionary<NSString *, NSNumber*> *filterDictionary = [self filterDictionary];
