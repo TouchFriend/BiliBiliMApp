@@ -68,6 +68,14 @@
     }
 }
 
+/// 使用Lynx版本的用户排名列表
+- (BOOL)useLynxUserRankListEntry {
+    if (NJ_LIVE_USER_COUNT_VALUE) {
+        return %orig;
+    }
+    return NO;
+}
+
 %end
 
 // 竖屏topBar
@@ -96,6 +104,14 @@
         %orig;
         return;
     }
+}
+
+/// 使用Lynx版本的用户排名列表
+- (BOOL)useLynxUserRankListEntry {
+    if (NJ_LIVE_USER_COUNT_VALUE) {
+        return %orig;
+    }
+    return NO;
 }
 
 %end
@@ -248,7 +264,7 @@
 }
 
 %end
-
+/*
 // 热门榜、人气榜
 %hook LynxView
 
@@ -273,7 +289,7 @@
 }
 
 %end
-
+ */
 // 直播详情-弹幕底部的功能卡
 %hook BBLChronFunctionCard
 
