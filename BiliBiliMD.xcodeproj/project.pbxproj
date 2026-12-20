@@ -473,7 +473,7 @@
 		BFA7A4A630D783CE00ADDFB6 /* NJDefaultPlaybackRate.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJDefaultPlaybackRate.mm; sourceTree = "<group>"; };
 		BFA7A4A730D783CE00ADDFB6 /* NJDefaultPlaybackRate.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJDefaultPlaybackRate.xm; sourceTree = "<group>"; };
 		BFA7A4A830D783CE00ADDFB6 /* NJPlaybackRate.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJPlaybackRate.mm; sourceTree = "<group>"; };
-		BFA7A4A930D783CE00ADDFB6 /* NJPlaybackRate.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJPlaybackRate.xm; sourceTree = "<group>"; };
+		BFA7A4A930D783CE00ADDFB6 /* NJPlaybackRate.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJPlaybackRate.xm; sourceTree = "<group>"; };
 		BFA7A4AB30D783CE00ADDFB6 /* NJStoryDataDispatcher.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryDataDispatcher.h; sourceTree = "<group>"; };
 		BFA7A4AC30D783CE00ADDFB6 /* NJStoryDataDispatcher.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJStoryDataDispatcher.m; sourceTree = "<group>"; };
 		BFA7A4AD30D783CE00ADDFB6 /* NJStoryDataHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJStoryDataHandler.h; sourceTree = "<group>"; };
@@ -532,7 +532,7 @@
 		BFA7A4EA30D783CE00ADDFB6 /* BAPIAppCardV1Card.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BAPIAppCardV1Card.h; sourceTree = "<group>"; };
 		BFA7A4EB30D783CE00ADDFB6 /* BAPIAppCardV1SmallCoverV5.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BAPIAppCardV1SmallCoverV5.h; sourceTree = "<group>"; };
 		BFA7A4ED30D783CE00ADDFB6 /* NJHotTopicAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJHotTopicAd.mm; sourceTree = "<group>"; };
-		BFA7A4EE30D783CE00ADDFB6 /* NJHotTopicAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJHotTopicAd.xm; sourceTree = "<group>"; };
+		BFA7A4EE30D783CE00ADDFB6 /* NJHotTopicAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJHotTopicAd.xm; sourceTree = "<group>"; };
 		BFA7A4F030D783CE00ADDFB6 /* NJLiveIndexFeedActivityCardV1Entity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJLiveIndexFeedActivityCardV1Entity.h; sourceTree = "<group>"; };
 		BFA7A4F130D783CE00ADDFB6 /* NJLiveIndexFeedActivityCardV1Entity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJLiveIndexFeedActivityCardV1Entity.m; sourceTree = "<group>"; };
 		BFA7A4F230D783CE00ADDFB6 /* NJLiveIndexFeedBannerV1Entity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJLiveIndexFeedBannerV1Entity.h; sourceTree = "<group>"; };
@@ -621,7 +621,7 @@
 		BFA7A55430D783CE00ADDFB6 /* NJApiDataManger.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJApiDataManger.h; sourceTree = "<group>"; };
 		BFA7A55530D783CE00ADDFB6 /* NJApiDataManger.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJApiDataManger.m; sourceTree = "<group>"; };
 		BFA7A55630D783CE00ADDFB6 /* NJNetworkService.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJNetworkService.mm; sourceTree = "<group>"; };
-		BFA7A55730D783CE00ADDFB6 /* NJNetworkService.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJNetworkService.xm; sourceTree = "<group>"; };
+		BFA7A55730D783CE00ADDFB6 /* NJNetworkService.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJNetworkService.xm; sourceTree = "<group>"; };
 		BFA7A55930D783CE00ADDFB6 /* NJSearchSquareCardEntity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSearchSquareCardEntity.h; sourceTree = "<group>"; };
 		BFA7A55A30D783CE00ADDFB6 /* NJSearchSquareCardEntity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJSearchSquareCardEntity.m; sourceTree = "<group>"; };
 		BFA7A55B30D783CE00ADDFB6 /* NJSearchSquareCardHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSearchSquareCardHandler.h; sourceTree = "<group>"; };
@@ -633,7 +633,7 @@
 		BFA7A56130D783CE00ADDFB6 /* NJSearchSquareTrendingEntity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJSearchSquareTrendingEntity.h; sourceTree = "<group>"; };
 		BFA7A56230D783CE00ADDFB6 /* NJSearchSquareTrendingEntity.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJSearchSquareTrendingEntity.m; sourceTree = "<group>"; };
 		BFA7A56430D783CE00ADDFB6 /* NJSearchResultAd.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NJSearchResultAd.mm; sourceTree = "<group>"; };
-		BFA7A56530D783CE00ADDFB6 /* NJSearchResultAd.xm */ = {isa = PBXFileReference; lastKnownFileType = text; path = NJSearchResultAd.xm; sourceTree = "<group>"; };
+		BFA7A56530D783CE00ADDFB6 /* NJSearchResultAd.xm */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.objcpp; path = NJSearchResultAd.xm; sourceTree = "<group>"; };
 		BFA7A56730D783CE00ADDFB6 /* BBMFInlineSettingCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BBMFInlineSettingCell.h; sourceTree = "<group>"; };
 		BFA7A56830D783CE00ADDFB6 /* NJInlineSettingModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJInlineSettingModel.h; sourceTree = "<group>"; };
 		BFA7A56930D783CE00ADDFB6 /* NJInlineSettingModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJInlineSettingModel.m; sourceTree = "<group>"; };

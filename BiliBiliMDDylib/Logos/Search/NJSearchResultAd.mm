@@ -1,4 +1,4 @@
-#line 1 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliTweak/BiliBiliTweak/src/Search/NJSearchResultAd.xm"
+#line 1 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Search/NJSearchResultAd.xm"
 
 
 #import <UIKit/UIKit.h>
@@ -30,7 +30,7 @@ __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 @class BAPIPolymerAppSearchV1SearchAllResponse; 
 
 
-#line 6 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliTweak/BiliBiliTweak/src/Search/NJSearchResultAd.xm"
+#line 6 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Search/NJSearchResultAd.xm"
 static BAPIPolymerAppSearchV1SearchAllResponse* (*_logos_orig$App$BAPIPolymerAppSearchV1SearchAllResponse$initWithData$extensionRegistry$error$)(_LOGOS_SELF_TYPE_INIT BAPIPolymerAppSearchV1SearchAllResponse*, SEL, id, id, id *) _LOGOS_RETURN_RETAINED; static BAPIPolymerAppSearchV1SearchAllResponse* _logos_method$App$BAPIPolymerAppSearchV1SearchAllResponse$initWithData$extensionRegistry$error$(_LOGOS_SELF_TYPE_INIT BAPIPolymerAppSearchV1SearchAllResponse*, SEL, id, id, id *) _LOGOS_RETURN_RETAINED; static NSSet<NSString *> * _logos_method$App$BAPIPolymerAppSearchV1SearchAllResponse$nj_filterCardTypes(_LOGOS_SELF_TYPE_NORMAL BAPIPolymerAppSearchV1SearchAllResponse* _LOGOS_SELF_CONST, SEL); 
 
 

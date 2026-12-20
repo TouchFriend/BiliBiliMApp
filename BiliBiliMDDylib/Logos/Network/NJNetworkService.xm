@@ -93,16 +93,30 @@ typedef void (^NJRequestCompletionHandler)(NSData *, NSURLResponse *, NSError *)
         /*
         if (data) {
             NSString *urlStr = response.URL.nj_fullPath;
-            id jsonObject = [NSJSONSerialization JSONObjectWithData:data
-                                                           options:NSJSONReadingMutableContainers
-                                                             error:nil];
-            NSData *jsonData = [NSJSONSerialization dataWithJSONObject:jsonObject
-                                                             options:NSJSONWritingPrettyPrinted
-                                                               error:nil];
+            NSError *error = nil;
 
-            NSString *jsonString = [[NSString alloc] initWithData:jsonData
-                                                          encoding:NSUTF8StringEncoding];
-            NSLog(@"%@:url:%@ \n%@", nj_logPrefix, urlStr, jsonString);
+            id jsonObject = [NSJSONSerialization JSONObjectWithData:data
+                                                            options:NSJSONReadingMutableContainers
+                                                              error:&error];
+
+            if (!error) {
+                NSData *jsonData = [NSJSONSerialization dataWithJSONObject:jsonObject
+                                                                   options:NSJSONWritingPrettyPrinted
+                                                                     error:&error];
+
+                if (!error) {
+                    NSString *jsonString = [[NSString alloc] initWithData:jsonData
+                                                                 encoding:NSUTF8StringEncoding];
+
+                    if (!error) {
+                        NSLog(@"%@1:url:%@ \n%@", nj_logPrefix, urlStr, jsonString);
+                    }
+                }
+            }
+
+            if (error) {
+                NSLog(@"%@1:url:%@ error:%@", nj_logPrefix, urlStr, error);
+            }
         }
          */
         if (completionHandler) {
@@ -118,6 +132,58 @@ typedef void (^NJRequestCompletionHandler)(NSData *, NSURLResponse *, NSError *)
 }
 
 
+
+%end
+
+/// Swift的网络请求
+%hook BFCHttpTask
+
+- (id)onCompletion:(void (^)(NSData *, NSURLResponse *, NSError *))completion {
+    void (^newCompletion)(NSData *, NSURLResponse *, NSError *) =
+    ^(NSData *data, NSURLResponse *response, NSError *error) {
+
+        /*
+        if (data) {
+            NSString *urlStr = response.URL.nj_fullPath;
+            NSError *error = nil;
+
+            id jsonObject = [NSJSONSerialization JSONObjectWithData:data
+                                                            options:NSJSONReadingMutableContainers
+                                                              error:&error];
+
+            if (!error) {
+                NSData *jsonData = [NSJSONSerialization dataWithJSONObject:jsonObject
+                                                                   options:NSJSONWritingPrettyPrinted
+                                                                     error:&error];
+
+                if (!error) {
+                    NSString *jsonString = [[NSString alloc] initWithData:jsonData
+                                                                 encoding:NSUTF8StringEncoding];
+
+                    if (!error) {
+                        NSLog(@"dddd%@2:url:%@ \n%@", nj_logPrefix, urlStr, jsonString);
+                    }
+                }
+            }
+
+            if (error) {
+                NSLog(@"%@2:url:%@ error:%@", nj_logPrefix, urlStr, error);
+            }
+        }
+         */
+        if (completion) {
+            data = [[NJApiDataManger sharedInstance] handleWithData:data
+                                                           response:response
+                                                              error:error];
+            completion(data,
+                              response,
+                              error);
+        }
+         
+    };
+    id ret = %orig(newCompletion);
+    return ret;
+}
 
 %end
 
@@ -200,6 +266,6 @@ typedef void (^NJRequestCompletionHandler)(NSData *, NSURLResponse *, NSError *)
 
 %ctor {
     if (NJ_MASTER_SWITCH_VALUE) {
-        %init(App);
+        %init(App, BFCHttpTask = objc_getClass("_TtC13BFCHttpModule11BFCHttpTask"));
     }
 }

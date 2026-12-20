@@ -20,6 +20,7 @@
 #import "NJMineDataItem.h"
 #import "NJStoryDataItem.h"
 #import "NJSkinDataItem.h"
+#import "NJCommonDefine.h"
 
 @interface NJApiDataManger ()
 
@@ -81,6 +82,35 @@
 - (NSData *)handleWithData:(NSData *)data
                   response:(NSURLResponse *)response
                      error:(NSError *)error {
+    /*
+    if (data) {
+        NSString *urlStr = response.URL.nj_fullPath;
+        NSError *error = nil;
+
+        id jsonObject = [NSJSONSerialization JSONObjectWithData:data
+                                                        options:NSJSONReadingMutableContainers
+                                                          error:&error];
+
+        if (!error) {
+            NSData *jsonData = [NSJSONSerialization dataWithJSONObject:jsonObject
+                                                               options:NSJSONWritingPrettyPrinted
+                                                                 error:&error];
+
+            if (!error) {
+                NSString *jsonString = [[NSString alloc] initWithData:jsonData
+                                                             encoding:NSUTF8StringEncoding];
+
+                if (!error) {
+                    NSLog(@"%@:url:%@ \n%@", nj_logPrefix, urlStr, jsonString);
+                }
+            }
+        }
+
+        if (error) {
+            NSLog(@"dddd%@:url:%@ error:%@", nj_logPrefix, urlStr, error);
+        }
+    }
+     */
     if (error) {
         return data;
     }

@@ -1,4 +1,4 @@
-#line 1 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliTweak/BiliBiliTweak/src/Home/Rcmd/NJRcmdAd.xm"
+#line 1 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Home/Rcmd/NJRcmdAd.xm"
 
 
 #import <UIKit/UIKit.h>
@@ -28,10 +28,10 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BBPegasusViewController; @class BFCRestrictedModeTeenagersAlertView; @class BFCPushGuideSheetView; @class BBPhoneTabBarBubbleView; @class BFCStoreScorePopupManager; 
+@class BFCStoreScorePopupManager; @class BFCRestrictedModeTeenagersAlertView; @class BBPegasusViewController; @class BFCPushGuideSheetView; @class BBPhoneTabBarBubbleView; 
 
 
-#line 7 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliTweak/BiliBiliTweak/src/Home/Rcmd/NJRcmdAd.xm"
+#line 7 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Home/Rcmd/NJRcmdAd.xm"
 static void (*_logos_meta_orig$App$BFCStoreScorePopupManager$showWithNeed$close$)(_LOGOS_SELF_TYPE_NORMAL Class _LOGOS_SELF_CONST, SEL, id, id); static void _logos_meta_method$App$BFCStoreScorePopupManager$showWithNeed$close$(_LOGOS_SELF_TYPE_NORMAL Class _LOGOS_SELF_CONST, SEL, id, id); static void (*_logos_meta_orig$App$BFCStoreScorePopupManager$showFromJSBWithNeed$close$)(_LOGOS_SELF_TYPE_NORMAL Class _LOGOS_SELF_CONST, SEL, id, id); static void _logos_meta_method$App$BFCStoreScorePopupManager$showFromJSBWithNeed$close$(_LOGOS_SELF_TYPE_NORMAL Class _LOGOS_SELF_CONST, SEL, id, id); static void (*_logos_meta_orig$App$BFCStoreScorePopupManager$showWithParam$need$close$)(_LOGOS_SELF_TYPE_NORMAL Class _LOGOS_SELF_CONST, SEL, id, id, id); static void _logos_meta_method$App$BFCStoreScorePopupManager$showWithParam$need$close$(_LOGOS_SELF_TYPE_NORMAL Class _LOGOS_SELF_CONST, SEL, id, id, id); static void (*_logos_orig$App$BFCStoreScorePopupManager$showWithAttentionCount$shareCount$likeCount$watchVideoCount$popperConfig$)(_LOGOS_SELF_TYPE_NORMAL BFCStoreScorePopupManager* _LOGOS_SELF_CONST, SEL, unsigned long long, unsigned long long, unsigned long long, unsigned long long, id); static void _logos_method$App$BFCStoreScorePopupManager$showWithAttentionCount$shareCount$likeCount$watchVideoCount$popperConfig$(_LOGOS_SELF_TYPE_NORMAL BFCStoreScorePopupManager* _LOGOS_SELF_CONST, SEL, unsigned long long, unsigned long long, unsigned long long, unsigned long long, id); static BFCPushGuideSheetView* (*_logos_orig$App$BFCPushGuideSheetView$initWithModel$delegate$spmid$)(_LOGOS_SELF_TYPE_INIT BFCPushGuideSheetView*, SEL, id, id, id) _LOGOS_RETURN_RETAINED; static BFCPushGuideSheetView* _logos_method$App$BFCPushGuideSheetView$initWithModel$delegate$spmid$(_LOGOS_SELF_TYPE_INIT BFCPushGuideSheetView*, SEL, id, id, id) _LOGOS_RETURN_RETAINED; static BBPhoneTabBarBubbleView* (*_logos_orig$App$BBPhoneTabBarBubbleView$initWithFrame$)(_LOGOS_SELF_TYPE_INIT BBPhoneTabBarBubbleView*, SEL, CGRect) _LOGOS_RETURN_RETAINED; static BBPhoneTabBarBubbleView* _logos_method$App$BBPhoneTabBarBubbleView$initWithFrame$(_LOGOS_SELF_TYPE_INIT BBPhoneTabBarBubbleView*, SEL, CGRect) _LOGOS_RETURN_RETAINED; static BOOL (*_logos_meta_orig$App$BFCRestrictedModeTeenagersAlertView$needShowTeenagersAlert)(_LOGOS_SELF_TYPE_NORMAL Class _LOGOS_SELF_CONST, SEL); static BOOL _logos_meta_method$App$BFCRestrictedModeTeenagersAlertView$needShowTeenagersAlert(_LOGOS_SELF_TYPE_NORMAL Class _LOGOS_SELF_CONST, SEL); static void (*_logos_orig$App$BBPegasusViewController$viewDidLoad)(_LOGOS_SELF_TYPE_NORMAL id _LOGOS_SELF_CONST, SEL); static void _logos_method$App$BBPegasusViewController$viewDidLoad(_LOGOS_SELF_TYPE_NORMAL id _LOGOS_SELF_CONST, SEL); 
 
 
