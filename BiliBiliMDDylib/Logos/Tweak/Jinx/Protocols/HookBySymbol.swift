@@ -8,7 +8,7 @@
 import Foundation
 import CydiaSubstrate
 
-/// 通过内存地址进行hook
+/// 通过符号进行hook
 public protocol HookBySymbol: Hookable {
     associatedtype T
     
