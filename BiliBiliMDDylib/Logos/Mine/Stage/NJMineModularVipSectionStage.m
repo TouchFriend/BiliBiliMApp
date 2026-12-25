@@ -23,8 +23,15 @@
     }
     
     NSMutableDictionary *data = [NSMutableDictionary dictionaryWithDictionary:(NSDictionary *)input];
-    data[@"modular_vip_section"][@"title"][@"text"] = @"我的会员";
-    data[@"modular_vip_section"][@"subtitle"][@"text"] = @"更多独家内容";
+    if (data[@"modular_vip_section"] == [NSNull null]) {
+        return [data copy];
+    }
+    if (data[@"modular_vip_section"][@"title"][@"text"]) {
+        data[@"modular_vip_section"][@"title"][@"text"] = @"我的会员";
+    }
+    if (data[@"modular_vip_section"][@"subtitle"][@"text"]) {
+        data[@"modular_vip_section"][@"subtitle"][@"text"] = @"更多独家内容";
+    }
     return [data copy];
 }
 
