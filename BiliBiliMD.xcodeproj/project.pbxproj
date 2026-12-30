@@ -38,6 +38,8 @@
 		BF0D03602DEDA95900115365 /* BiliBiliMDDylib.h in Headers */ = {isa = PBXBuildFile; fileRef = BF0D035F2DEDA95900115365 /* BiliBiliMDDylib.h */; };
 		BF0D03622DEDA95900115365 /* BiliBiliMDDylib.m in Sources */ = {isa = PBXBuildFile; fileRef = BF0D03612DEDA95900115365 /* BiliBiliMDDylib.m */; };
 		BF2FE89F30D2785800BAC41D /* ReflectionMirror in Frameworks */ = {isa = PBXBuildFile; productRef = BF2FE89E30D2785800BAC41D /* ReflectionMirror */; };
+		BF7130BE30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.h in Headers */ = {isa = PBXBuildFile; fileRef = BF7130BC30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.h */; };
+		BF7130BF30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.m in Sources */ = {isa = PBXBuildFile; fileRef = BF7130BD30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.m */; };
 		BF71A6B330D50BD800CE35A9 /* ReflectionMirror in Frameworks */ = {isa = PBXBuildFile; productRef = BF2FE55D30D26F9B00BAC41D /* ReflectionMirror */; };
 		BFA7A63B30D783CE00ADDFB6 /* NSBundle+NJLoadBundle.h in Headers */ = {isa = PBXBuildFile; fileRef = BFA7A49230D783CE00ADDFB6 /* NSBundle+NJLoadBundle.h */; };
 		BFA7A63C30D783CE00ADDFB6 /* NJSettingSkullViewModel.h in Headers */ = {isa = PBXBuildFile; fileRef = BFA7A58030D783CE00ADDFB6 /* NJSettingSkullViewModel.h */; };
@@ -447,6 +449,8 @@
 		BF0D03582DEDA95900115365 /* AntiAntiDebug.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AntiAntiDebug.m; sourceTree = "<group>"; };
 		BF0D035F2DEDA95900115365 /* BiliBiliMDDylib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BiliBiliMDDylib.h; sourceTree = "<group>"; };
 		BF0D03612DEDA95900115365 /* BiliBiliMDDylib.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BiliBiliMDDylib.m; sourceTree = "<group>"; };
+		BF7130BC30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NJLiveSecondGetListV2DataItem.h; sourceTree = "<group>"; };
+		BF7130BD30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NJLiveSecondGetListV2DataItem.m; sourceTree = "<group>"; };
 		BFA7A48E30D783CE00ADDFB6 /* NSBundle+NJBundleCategory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSBundle+NJBundleCategory.h"; sourceTree = "<group>"; };
 		BFA7A48F30D783CE00ADDFB6 /* NSBundle+NJBundleCategory.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NSBundle+NJBundleCategory.m"; sourceTree = "<group>"; };
 		BFA7A49030D783CE00ADDFB6 /* NSBundle+NJImageLoading.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NSBundle+NJImageLoading.h"; sourceTree = "<group>"; };
@@ -1197,6 +1201,8 @@
 			children = (
 				BFA7A50030D783CE00ADDFB6 /* NJLiveSecondGetListDataItem.h */,
 				BFA7A50130D783CE00ADDFB6 /* NJLiveSecondGetListDataItem.m */,
+				BF7130BC30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.h */,
+				BF7130BD30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.m */,
 			);
 			path = SecondGetList;
 			sourceTree = "<group>";
@@ -1926,6 +1932,7 @@
 				BFA7A67830D783CE00ADDFB6 /* NJApiRequest.h in Headers */,
 				BFA7A67930D783CE00ADDFB6 /* NJTabDataItem.h in Headers */,
 				BFA7A67A30D783CE00ADDFB6 /* BBPlayerPlayback.h in Headers */,
+				BF7130BE30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.h in Headers */,
 				BFA7A67B30D783CE00ADDFB6 /* SVProgressHUD.h in Headers */,
 				BFA7A67C30D783CE00ADDFB6 /* mz_strm_zlib.h in Headers */,
 				BFA7A67D30D783CE00ADDFB6 /* NJPipelineStage.h in Headers */,
@@ -2250,6 +2257,7 @@
 				BFA7A70330D783CE00ADDFB6 /* NJSearchResultAd.mm in Sources */,
 				BFA7A70430D783CE00ADDFB6 /* NJStoryAd.mm in Sources */,
 				BFA7A70530D783CE00ADDFB6 /* ChangePlaybackRateTool.swift in Sources */,
+				BF7130BF30E49D2C00B7C494 /* NJLiveSecondGetListV2DataItem.m in Sources */,
 				BFA7A70630D783CE00ADDFB6 /* SafeDictionary.swift in Sources */,
 				BFA7A70730D783CE00ADDFB6 /* NJStoryCreativeEntranceStage.m in Sources */,
 				BFA7A70830D783CE00ADDFB6 /* mz_strm_wzaes.c in Sources */,

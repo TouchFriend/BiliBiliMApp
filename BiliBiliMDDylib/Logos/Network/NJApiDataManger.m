@@ -21,6 +21,7 @@
 #import "NJStoryDataItem.h"
 #import "NJSkinDataItem.h"
 #import "NJCommonDefine.h"
+#import "NJLiveSecondGetListV2DataItem.h"
 
 @interface NJApiDataManger ()
 
@@ -107,7 +108,7 @@
         }
 
         if (error) {
-            NSLog(@"dddd%@:url:%@ error:%@", nj_logPrefix, urlStr, error);
+            NSLog(@"%@:url:%@ error:%@", nj_logPrefix, urlStr, error);
         }
     }
      */
@@ -136,6 +137,7 @@
         _itemClasses = @[[NJRcmdCardDataItem class],            // 首页-推荐
                          [NJLiveIndexFeedDataItem class],       // 首页-直播-索引
                          [NJLiveSecondGetListDataItem class],   // 首页-直播-具体板块数据
+                         [NJLiveSecondGetListV2DataItem class], // 首页-直播-具体板块数据V2
                          [NJAnimeChannelDataItem class],        // 首页-动画
                          [NJSearchSquareDataItem class],        // 搜索广场
                          [NJTabDataItem class],                 // 首页的版块
