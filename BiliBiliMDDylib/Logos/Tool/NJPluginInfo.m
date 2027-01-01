@@ -16,7 +16,7 @@
 
 /// 插件版本
 + (NSString *)pluginVersion {
-    return @"3.2.0";
+    return @"4.0.0";
 }
 
 /// App版本

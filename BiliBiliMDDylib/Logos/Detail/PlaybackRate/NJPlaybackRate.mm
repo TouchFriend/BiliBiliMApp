@@ -1,4 +1,4 @@
-#line 1 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Detail/PlaybackRate/NJPlaybackRate.xm"
+#line 1 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliTweak/BiliBiliTweak/src/Detail/PlaybackRate/NJPlaybackRate.xm"
 
 #import <UIKit/UIKit.h>
 #include <mach-o/dyld.h>
@@ -35,10 +35,10 @@
 
 __asm__(".linker_option \"-framework\", \"CydiaSubstrate\"");
 
-@class BBPlayerPlayerRateModel; @class IJKFFMoviePlayerControllerFFPlay; @class BBPlayerPlaySettingWidgetV2; 
+@class IJKFFMoviePlayerControllerFFPlay; @class BBPlayerPlaySettingWidgetV2; @class BBPlayerPlayerRateModel; 
 
 
-#line 14 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliMApp/BiliBiliMDDylib/Logos/Detail/PlaybackRate/NJPlaybackRate.xm"
+#line 14 "/Users/touchworld/Documents/iOSDisassembler/hook/bilibili/BiliBiliTweak/BiliBiliTweak/src/Detail/PlaybackRate/NJPlaybackRate.xm"
 static void (*_logos_orig$App$IJKFFMoviePlayerControllerFFPlay$setPlaybackRate$)(_LOGOS_SELF_TYPE_NORMAL IJKFFMoviePlayerControllerFFPlay* _LOGOS_SELF_CONST, SEL, float); static void _logos_method$App$IJKFFMoviePlayerControllerFFPlay$setPlaybackRate$(_LOGOS_SELF_TYPE_NORMAL IJKFFMoviePlayerControllerFFPlay* _LOGOS_SELF_CONST, SEL, float); static NSString * (*_logos_orig$App$BBPlayerPlayerRateModel$description)(_LOGOS_SELF_TYPE_NORMAL BBPlayerPlayerRateModel* _LOGOS_SELF_CONST, SEL); static NSString * _logos_method$App$BBPlayerPlayerRateModel$description(_LOGOS_SELF_TYPE_NORMAL BBPlayerPlayerRateModel* _LOGOS_SELF_CONST, SEL); static id (*_logos_orig$App$BBPlayerPlaySettingWidgetV2$playbackRate$)(_LOGOS_SELF_TYPE_NORMAL BBPlayerPlaySettingWidgetV2* _LOGOS_SELF_CONST, SEL, id); static id _logos_method$App$BBPlayerPlaySettingWidgetV2$playbackRate$(_LOGOS_SELF_TYPE_NORMAL BBPlayerPlaySettingWidgetV2* _LOGOS_SELF_CONST, SEL, id); 
 
 
